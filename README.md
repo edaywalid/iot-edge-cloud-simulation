@@ -1,6 +1,44 @@
-# Edge-Cloud IoT simulation
+# Edge-Cloud Intelligence for IoT
 
-Compares Cloud-only, Edge-only and Hybrid processing under identical workloads and network conditions.
+Where should an IoT decision be taken: in the cloud, on a gateway next to the sensors, or on both?
+This project compares **Cloud-only**, **Edge-only** and **Hybrid** by experiment: real MQTT messages, a
+controlled network, 7 scenarios, 210 runs.
+
+**[Open the live demo](https://edaywalid.github.io/iot-edge-cloud-simulation/)** |
+[Report (PDF)](report/report.pdf) | [Slides (PDF)](presentation/slides.pdf) | [All result tables](results/report/tables.md)
+
+[![Three greenhouses during a 30 s internet cut: Cloud-only does not react, Edge-only and Hybrid do](report/images/viewer_cut.png)](https://edaywalid.github.io/iot-edge-cloud-simulation/?step=7)
+
+*A 30 s internet cut in the 3D viewer. Red zones need action and nobody knows; blue zones were noticed.
+The viewer replays measured data; plants, vents and hardware are illustration.*
+
+## Main results
+
+Means over 10 repetitions.
+
+| | Cloud-only | Edge-only | Hybrid |
+|---|---:|---:|---:|
+| Latency, normal network, 100 devices (S3) | 24.7 ms | 0.79 ms | 0.82 ms |
+| Latency, 200 ms network delay (S4) | 204.7 ms | 0.86 ms | 0.74 ms |
+| Messages decided, 5% loss (S5) | 95.1% | 100% | 100% |
+| Messages decided, 64 kbit/s link (S6) | 45.0% | 100% | 100% |
+| Incidents noticed in time, 30 s cut (S7) | 60.5% | 100% | 100% |
+| Data sent to the cloud in 60 s (S3) | 972 kB | 0 | 192 kB |
+
+After the cut, Cloud-only delivers 100% of its messages, yet misses about 40% of the incidents.
+All processes run on one computer and only the gateway-to-cloud link is degraded: see the limitations in the report.
+
+## Repository
+
+| Path | Content |
+|---|---|
+| `iotsim/` | devices, gateway, network simulator, cloud service, metrics |
+| `run.py`, `config.yaml` | experiment runner; scenarios, parameters and seeds |
+| `check_results.py`, `report.py` | comparison with theory; tables and graphs |
+| `viewer/`, `view.py` | 3D viewer and its local server |
+| `results/` | raw data of every run, summaries, graphs |
+| `report/`, `presentation/` | report and slides (Typst sources and PDF) |
+| `tests/` | automatic tests |
 
 ## Install
 
@@ -29,6 +67,8 @@ python report.py                                          # tables and graphs, i
 runs again. Run the final campaign on an otherwise idle computer, plugged in.
 
 ## 3D viewer
+
+Online: <https://edaywalid.github.io/iot-edge-cloud-simulation/>. Locally, without internet:
 
 ```
 python view.py
@@ -99,3 +139,9 @@ same seeds and are not used in the results (report, section 5.7). `results/run_f
 typst compile --root . report/report.typ             # after report.py
 typst compile --root . presentation/slides.typ
 ```
+
+Both need [Typst](https://typst.app).
+
+## Authors
+
+BECHAR Walid and BENALIA Mohamed, USTHB, IoT module, 2026/2027.
