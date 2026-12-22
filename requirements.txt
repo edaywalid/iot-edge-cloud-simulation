@@ -1,0 +1,5 @@
+paho-mqtt==2.1.0
+psutil>=6,<8
+PyYAML>=6,<7
+pytest>=8
+matplotlib>=3.9,<4

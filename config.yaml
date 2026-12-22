@@ -1,0 +1,49 @@
+# All experiment parameters. Scenario values come from the assignment: do not change them.
+
+timing:
+  warmup_s: 10        # traffic flows, but is excluded from the metrics
+  duration_s: 60      # measured window, t=0 to t=60
+  grace_s: 5          # after t=60, in-flight messages may still arrive; later ones count as undelivered
+
+# One seed per named repetition (rep01 = first seed, and so on).
+seeds: [1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010]
+
+mqtt:
+  qos: 1
+  edge_port: 18830    # broker on the local site
+  cloud_port: 18831   # broker on the cloud side
+
+# The single event rule, used by the edge and by the cloud.
+rule:
+  temperature_max: 35.0   # degrees C, event when strictly above
+  humidity_max: 85.0      # percent, event when strictly above
+
+# Physical bounds: a measurement outside them is rejected as invalid.
+validation:
+  temperature: [-40, 85]
+  humidity: [0, 100]
+  light: [0, 100000]
+
+# Hybrid only: a non-event measurement is redundant, and not forwarded, if it moved less than
+# both deadbands since the last forwarded value of that device and the heartbeat is not due.
+filter:
+  temperature_deadband: 0.5
+  humidity_deadband: 2.0
+  heartbeat_s: 10
+
+gateway:
+  buffer_during_outage: true   # store-and-forward, identical for cloud-only and hybrid
+  buffer_limit: 10000          # messages; the oldest is dropped when full
+
+network:
+  max_attempts: 1        # 1 = a lost message stays lost; above 1 = simulated-link retransmission
+  retry_timeout_s: 0.5   # wait before a retransmission, if enabled
+
+scenarios:
+  S1: {name: Baseline small scale,    devices: 10,  delay_ms: 20,  loss: 0.0,  bandwidth_bps: 1000000}
+  S2: {name: Medium scale,            devices: 50,  delay_ms: 20,  loss: 0.0,  bandwidth_bps: 1000000}
+  S3: {name: Large scale,             devices: 100, delay_ms: 20,  loss: 0.0,  bandwidth_bps: 1000000}
+  S4: {name: High latency,            devices: 100, delay_ms: 200, loss: 0.0,  bandwidth_bps: 1000000}
+  S5: {name: Message loss,            devices: 100, delay_ms: 20,  loss: 0.05, bandwidth_bps: 1000000}
+  S6: {name: Limited bandwidth,       devices: 100, delay_ms: 20,  loss: 0.0,  bandwidth_bps: 64000}
+  S7: {name: Temporary disconnection, devices: 100, delay_ms: 20,  loss: 0.0,  bandwidth_bps: 1000000, outage_s: [20, 50]}

@@ -1,0 +1,2071 @@
+S1 cloud rep01
+  ok   run self-checks: none
+  ok   messages generated: 600
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 700 received, 700 stored
+  ok   no message beats the link: min 21.52 ms, theory 21.27 ms
+  ok   bandwidth respected: 97183 of 7500000 bytes
+  ok   one-way transit: median 23.70 ms, theory 21.27 ms plus 0.01 ms of queueing
+  ok   no random loss: 0
+S1 cloud rep02
+  ok   run self-checks: none
+  ok   messages generated: 600
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 700 received, 700 stored
+  ok   no message beats the link: min 21.54 ms, theory 21.27 ms
+  ok   bandwidth respected: 97210 of 7500000 bytes
+  ok   one-way transit: median 23.19 ms, theory 21.27 ms plus 0.01 ms of queueing
+  ok   no random loss: 0
+S1 cloud rep03
+  ok   run self-checks: none
+  ok   messages generated: 600
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 700 received, 700 stored
+  ok   no message beats the link: min 21.80 ms, theory 21.27 ms
+  ok   bandwidth respected: 97199 of 7500000 bytes
+  ok   one-way transit: median 26.17 ms, theory 21.27 ms plus 0.01 ms of queueing
+  ok   no random loss: 0
+S1 cloud rep04
+  ok   run self-checks: none
+  ok   messages generated: 600
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 700 received, 700 stored
+  ok   no message beats the link: min 21.68 ms, theory 21.27 ms
+  ok   bandwidth respected: 97169 of 7500000 bytes
+  ok   one-way transit: median 25.49 ms, theory 21.27 ms plus 0.01 ms of queueing
+  ok   no random loss: 0
+S1 cloud rep05
+  ok   run self-checks: none
+  ok   messages generated: 600
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 700 received, 700 stored
+  ok   no message beats the link: min 21.60 ms, theory 21.27 ms
+  ok   bandwidth respected: 97220 of 7500000 bytes
+  ok   one-way transit: median 25.96 ms, theory 21.27 ms plus 0.01 ms of queueing
+  ok   no random loss: 0
+S1 cloud rep06
+  ok   run self-checks: none
+  ok   messages generated: 600
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 700 received, 700 stored
+  ok   no message beats the link: min 21.55 ms, theory 21.28 ms
+  ok   bandwidth respected: 97194 of 7500000 bytes
+  ok   one-way transit: median 24.28 ms, theory 21.28 ms plus 0.01 ms of queueing
+  ok   no random loss: 0
+S1 cloud rep07
+  ok   run self-checks: none
+  ok   messages generated: 600
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 700 received, 700 stored
+  ok   no message beats the link: min 21.60 ms, theory 21.27 ms
+  ok   bandwidth respected: 97183 of 7500000 bytes
+  ok   one-way transit: median 25.40 ms, theory 21.27 ms plus 0.01 ms of queueing
+  ok   no random loss: 0
+S1 cloud rep08
+  ok   run self-checks: none
+  ok   messages generated: 600
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 700 received, 700 stored
+  ok   no message beats the link: min 21.49 ms, theory 21.28 ms
+  ok   bandwidth respected: 97177 of 7500000 bytes
+  ok   one-way transit: median 24.70 ms, theory 21.28 ms plus 0.01 ms of queueing
+  ok   no random loss: 0
+S1 cloud rep09
+  ok   run self-checks: none
+  ok   messages generated: 600
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 700 received, 700 stored
+  ok   no message beats the link: min 21.56 ms, theory 21.27 ms
+  ok   bandwidth respected: 97214 of 7500000 bytes
+  ok   one-way transit: median 25.44 ms, theory 21.27 ms plus 0.01 ms of queueing
+  ok   no random loss: 0
+S1 cloud rep10
+  ok   run self-checks: none
+  ok   messages generated: 600
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 700 received, 700 stored
+  ok   no message beats the link: min 21.77 ms, theory 21.26 ms
+  ok   bandwidth respected: 97154 of 7500000 bytes
+  ok   one-way transit: median 26.31 ms, theory 21.26 ms plus 0.01 ms of queueing
+  ok   no random loss: 0
+S1 edge rep01
+  ok   run self-checks: none
+  ok   messages generated: 600
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 0 received, 0 stored
+  ok   local decision, untouched by the network: median 0.41 ms, 100.0% decided
+  ok   nothing on the WAN: 0 bytes
+S1 edge rep02
+  ok   run self-checks: none
+  ok   messages generated: 600
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 0 received, 0 stored
+  ok   local decision, untouched by the network: median 0.38 ms, 100.0% decided
+  ok   nothing on the WAN: 0 bytes
+S1 edge rep03
+  ok   run self-checks: none
+  ok   messages generated: 600
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 0 received, 0 stored
+  ok   local decision, untouched by the network: median 0.96 ms, 100.0% decided
+  ok   nothing on the WAN: 0 bytes
+S1 edge rep04
+  ok   run self-checks: none
+  ok   messages generated: 600
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 0 received, 0 stored
+  ok   local decision, untouched by the network: median 0.80 ms, 100.0% decided
+  ok   nothing on the WAN: 0 bytes
+S1 edge rep05
+  ok   run self-checks: none
+  ok   messages generated: 600
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 0 received, 0 stored
+  ok   local decision, untouched by the network: median 0.41 ms, 100.0% decided
+  ok   nothing on the WAN: 0 bytes
+S1 edge rep06
+  ok   run self-checks: none
+  ok   messages generated: 600
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 0 received, 0 stored
+  ok   local decision, untouched by the network: median 0.59 ms, 100.0% decided
+  ok   nothing on the WAN: 0 bytes
+S1 edge rep07
+  ok   run self-checks: none
+  ok   messages generated: 600
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 0 received, 0 stored
+  ok   local decision, untouched by the network: median 0.90 ms, 100.0% decided
+  ok   nothing on the WAN: 0 bytes
+S1 edge rep08
+  ok   run self-checks: none
+  ok   messages generated: 600
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 0 received, 0 stored
+  ok   local decision, untouched by the network: median 0.45 ms, 100.0% decided
+  ok   nothing on the WAN: 0 bytes
+S1 edge rep09
+  ok   run self-checks: none
+  ok   messages generated: 600
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 0 received, 0 stored
+  ok   local decision, untouched by the network: median 0.78 ms, 100.0% decided
+  ok   nothing on the WAN: 0 bytes
+S1 edge rep10
+  ok   run self-checks: none
+  ok   messages generated: 600
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 0 received, 0 stored
+  ok   local decision, untouched by the network: median 1.15 ms, 100.0% decided
+  ok   nothing on the WAN: 0 bytes
+S1 hybrid rep01
+  ok   run self-checks: none
+  ok   messages generated: 600
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 141 received, 141 stored
+  ok   local decision, untouched by the network: median 0.45 ms, 100.0% decided
+  ok   no message beats the link: min 21.68 ms, theory 21.38 ms
+  ok   bandwidth respected: 19735 of 7500000 bytes
+  ok   one-way transit: median 25.21 ms, theory 21.38 ms plus 0.00 ms of queueing
+  ok   no random loss: 0
+S1 hybrid rep02
+  ok   run self-checks: none
+  ok   messages generated: 600
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 134 received, 134 stored
+  ok   local decision, untouched by the network: median 0.40 ms, 100.0% decided
+  ok   no message beats the link: min 21.71 ms, theory 21.38 ms
+  ok   bandwidth respected: 21445 of 7500000 bytes
+  ok   one-way transit: median 24.35 ms, theory 21.38 ms plus 0.00 ms of queueing
+  ok   no random loss: 0
+S1 hybrid rep03
+  ok   run self-checks: none
+  ok   messages generated: 600
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 110 received, 110 stored
+  ok   local decision, untouched by the network: median 1.09 ms, 100.0% decided
+  ok   no message beats the link: min 22.19 ms, theory 21.37 ms
+  ok   bandwidth respected: 17470 of 7500000 bytes
+  ok   one-way transit: median 25.95 ms, theory 21.37 ms plus 0.00 ms of queueing
+  ok   no random loss: 0
+S1 hybrid rep04
+  ok   run self-checks: none
+  ok   messages generated: 600
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 112 received, 112 stored
+  ok   local decision, untouched by the network: median 0.84 ms, 100.0% decided
+  ok   no message beats the link: min 22.05 ms, theory 21.38 ms
+  ok   bandwidth respected: 15604 of 7500000 bytes
+  ok   one-way transit: median 25.53 ms, theory 21.38 ms plus 0.00 ms of queueing
+  ok   no random loss: 0
+S1 hybrid rep05
+  ok   run self-checks: none
+  ok   messages generated: 600
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 121 received, 121 stored
+  ok   local decision, untouched by the network: median 0.39 ms, 100.0% decided
+  ok   no message beats the link: min 21.75 ms, theory 21.38 ms
+  ok   bandwidth respected: 18276 of 7500000 bytes
+  ok   one-way transit: median 23.84 ms, theory 21.38 ms plus 0.00 ms of queueing
+  ok   no random loss: 0
+S1 hybrid rep06
+  ok   run self-checks: none
+  ok   messages generated: 600
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 119 received, 119 stored
+  ok   local decision, untouched by the network: median 0.37 ms, 100.0% decided
+  ok   no message beats the link: min 21.69 ms, theory 21.38 ms
+  ok   bandwidth respected: 16464 of 7500000 bytes
+  ok   one-way transit: median 24.11 ms, theory 21.38 ms plus 0.00 ms of queueing
+  ok   no random loss: 0
+S1 hybrid rep07
+  ok   run self-checks: none
+  ok   messages generated: 600
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 133 received, 133 stored
+  ok   local decision, untouched by the network: median 0.92 ms, 100.0% decided
+  ok   no message beats the link: min 22.16 ms, theory 21.38 ms
+  ok   bandwidth respected: 21382 of 7500000 bytes
+  ok   one-way transit: median 26.31 ms, theory 21.38 ms plus 0.00 ms of queueing
+  ok   no random loss: 0
+S1 hybrid rep08
+  ok   run self-checks: none
+  ok   messages generated: 600
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 108 received, 108 stored
+  ok   local decision, untouched by the network: median 0.69 ms, 100.0% decided
+  ok   no message beats the link: min 21.91 ms, theory 21.38 ms
+  ok   bandwidth respected: 16472 of 7500000 bytes
+  ok   one-way transit: median 26.30 ms, theory 21.38 ms plus 0.00 ms of queueing
+  ok   no random loss: 0
+S1 hybrid rep09
+  ok   run self-checks: none
+  ok   messages generated: 600
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 132 received, 132 stored
+  ok   local decision, untouched by the network: median 0.76 ms, 100.0% decided
+  ok   no message beats the link: min 21.82 ms, theory 21.38 ms
+  ok   bandwidth respected: 21486 of 7500000 bytes
+  ok   one-way transit: median 26.09 ms, theory 21.38 ms plus 0.00 ms of queueing
+  ok   no random loss: 0
+S1 hybrid rep10
+  ok   run self-checks: none
+  ok   messages generated: 600
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 144 received, 144 stored
+  ok   local decision, untouched by the network: median 1.07 ms, 100.0% decided
+  ok   no message beats the link: min 22.41 ms, theory 21.38 ms
+  ok   bandwidth respected: 21090 of 7500000 bytes
+  ok   one-way transit: median 26.24 ms, theory 21.38 ms plus 0.00 ms of queueing
+  ok   no random loss: 0
+S2 cloud rep01
+  ok   run self-checks: none
+  ok   messages generated: 3000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 3500 received, 3500 stored
+  ok   no message beats the link: min 21.41 ms, theory 21.26 ms
+  ok   bandwidth respected: 485921 of 7500000 bytes
+  ok   one-way transit: median 22.68 ms, theory 21.26 ms plus 0.04 ms of queueing
+  ok   no random loss: 0
+S2 cloud rep02
+  ok   run self-checks: none
+  ok   messages generated: 3000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 3500 received, 3500 stored
+  ok   no message beats the link: min 21.46 ms, theory 21.26 ms
+  ok   bandwidth respected: 486023 of 7500000 bytes
+  ok   one-way transit: median 22.97 ms, theory 21.26 ms plus 0.04 ms of queueing
+  ok   no random loss: 0
+S2 cloud rep03
+  ok   run self-checks: none
+  ok   messages generated: 3000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 3500 received, 3500 stored
+  ok   no message beats the link: min 21.55 ms, theory 21.26 ms
+  ok   bandwidth respected: 485921 of 7500000 bytes
+  ok   one-way transit: median 23.66 ms, theory 21.26 ms plus 0.04 ms of queueing
+  ok   no random loss: 0
+S2 cloud rep04
+  ok   run self-checks: none
+  ok   messages generated: 3000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 3500 received, 3500 stored
+  ok   no message beats the link: min 21.56 ms, theory 21.26 ms
+  ok   bandwidth respected: 486150 of 7500000 bytes
+  ok   one-way transit: median 23.30 ms, theory 21.26 ms plus 0.04 ms of queueing
+  ok   no random loss: 0
+S2 cloud rep05
+  ok   run self-checks: none
+  ok   messages generated: 3000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 3500 received, 3500 stored
+  ok   no message beats the link: min 21.49 ms, theory 21.27 ms
+  ok   bandwidth respected: 485972 of 7500000 bytes
+  ok   one-way transit: median 23.26 ms, theory 21.27 ms plus 0.04 ms of queueing
+  ok   no random loss: 0
+S2 cloud rep06
+  ok   run self-checks: none
+  ok   messages generated: 3000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 3500 received, 3500 stored
+  ok   no message beats the link: min 21.49 ms, theory 21.26 ms
+  ok   bandwidth respected: 486028 of 7500000 bytes
+  ok   one-way transit: median 22.91 ms, theory 21.26 ms plus 0.04 ms of queueing
+  ok   no random loss: 0
+S2 cloud rep07
+  ok   run self-checks: none
+  ok   messages generated: 3000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 3500 received, 3500 stored
+  ok   no message beats the link: min 21.46 ms, theory 21.26 ms
+  ok   bandwidth respected: 485990 of 7500000 bytes
+  ok   one-way transit: median 23.68 ms, theory 21.26 ms plus 0.04 ms of queueing
+  ok   no random loss: 0
+S2 cloud rep08
+  ok   run self-checks: none
+  ok   messages generated: 3000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 3500 received, 3500 stored
+  ok   no message beats the link: min 21.44 ms, theory 21.26 ms
+  ok   bandwidth respected: 485933 of 7500000 bytes
+  ok   one-way transit: median 23.20 ms, theory 21.26 ms plus 0.04 ms of queueing
+  ok   no random loss: 0
+S2 cloud rep09
+  ok   run self-checks: none
+  ok   messages generated: 3000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 3500 received, 3500 stored
+  ok   no message beats the link: min 21.42 ms, theory 21.26 ms
+  ok   bandwidth respected: 485963 of 7500000 bytes
+  ok   one-way transit: median 23.63 ms, theory 21.26 ms plus 0.04 ms of queueing
+  ok   no random loss: 0
+S2 cloud rep10
+  ok   run self-checks: none
+  ok   messages generated: 3000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 3500 received, 3500 stored
+  ok   no message beats the link: min 21.52 ms, theory 21.27 ms
+  ok   bandwidth respected: 485930 of 7500000 bytes
+  ok   one-way transit: median 23.59 ms, theory 21.27 ms plus 0.04 ms of queueing
+  ok   no random loss: 0
+S2 edge rep01
+  ok   run self-checks: none
+  ok   messages generated: 3000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 0 received, 0 stored
+  ok   local decision, untouched by the network: median 0.33 ms, 100.0% decided
+  ok   nothing on the WAN: 0 bytes
+S2 edge rep02
+  ok   run self-checks: none
+  ok   messages generated: 3000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 0 received, 0 stored
+  ok   local decision, untouched by the network: median 0.49 ms, 100.0% decided
+  ok   nothing on the WAN: 0 bytes
+S2 edge rep03
+  ok   run self-checks: none
+  ok   messages generated: 3000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 0 received, 0 stored
+  ok   local decision, untouched by the network: median 0.85 ms, 100.0% decided
+  ok   nothing on the WAN: 0 bytes
+S2 edge rep04
+  ok   run self-checks: none
+  ok   messages generated: 3000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 0 received, 0 stored
+  ok   local decision, untouched by the network: median 0.69 ms, 100.0% decided
+  ok   nothing on the WAN: 0 bytes
+S2 edge rep05
+  ok   run self-checks: none
+  ok   messages generated: 3000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 0 received, 0 stored
+  ok   local decision, untouched by the network: median 0.43 ms, 100.0% decided
+  ok   nothing on the WAN: 0 bytes
+S2 edge rep06
+  ok   run self-checks: none
+  ok   messages generated: 3000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 0 received, 0 stored
+  ok   local decision, untouched by the network: median 0.42 ms, 100.0% decided
+  ok   nothing on the WAN: 0 bytes
+S2 edge rep07
+  ok   run self-checks: none
+  ok   messages generated: 3000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 0 received, 0 stored
+  ok   local decision, untouched by the network: median 0.69 ms, 100.0% decided
+  ok   nothing on the WAN: 0 bytes
+S2 edge rep08
+  ok   run self-checks: none
+  ok   messages generated: 3000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 0 received, 0 stored
+  ok   local decision, untouched by the network: median 0.51 ms, 100.0% decided
+  ok   nothing on the WAN: 0 bytes
+S2 edge rep09
+  ok   run self-checks: none
+  ok   messages generated: 3000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 0 received, 0 stored
+  ok   local decision, untouched by the network: median 0.43 ms, 100.0% decided
+  ok   nothing on the WAN: 0 bytes
+S2 edge rep10
+  ok   run self-checks: none
+  ok   messages generated: 3000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 0 received, 0 stored
+  ok   local decision, untouched by the network: median 0.58 ms, 100.0% decided
+  ok   nothing on the WAN: 0 bytes
+S2 hybrid rep01
+  ok   run self-checks: none
+  ok   messages generated: 3000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 661 received, 661 stored
+  ok   local decision, untouched by the network: median 0.38 ms, 100.0% decided
+  ok   no message beats the link: min 21.65 ms, theory 21.38 ms
+  ok   bandwidth respected: 98490 of 7500000 bytes
+  ok   one-way transit: median 24.37 ms, theory 21.38 ms plus 0.01 ms of queueing
+  ok   no random loss: 0
+S2 hybrid rep02
+  ok   run self-checks: none
+  ok   messages generated: 3000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 700 received, 700 stored
+  ok   local decision, untouched by the network: median 0.77 ms, 100.0% decided
+  ok   no message beats the link: min 21.80 ms, theory 21.38 ms
+  ok   bandwidth respected: 110256 of 7500000 bytes
+  ok   one-way transit: median 25.45 ms, theory 21.38 ms plus 0.01 ms of queueing
+  ok   no random loss: 0
+S2 hybrid rep03
+  ok   run self-checks: none
+  ok   messages generated: 3000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 655 received, 655 stored
+  ok   local decision, untouched by the network: median 0.86 ms, 100.0% decided
+  ok   no message beats the link: min 21.77 ms, theory 21.37 ms
+  ok   bandwidth respected: 100666 of 7500000 bytes
+  ok   one-way transit: median 25.41 ms, theory 21.37 ms plus 0.01 ms of queueing
+  ok   no random loss: 0
+S2 hybrid rep04
+  ok   run self-checks: none
+  ok   messages generated: 3000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 669 received, 669 stored
+  ok   local decision, untouched by the network: median 0.59 ms, 100.0% decided
+  ok   no message beats the link: min 21.74 ms, theory 21.37 ms
+  ok   bandwidth respected: 97558 of 7500000 bytes
+  ok   one-way transit: median 25.04 ms, theory 21.37 ms plus 0.01 ms of queueing
+  ok   no random loss: 0
+S2 hybrid rep05
+  ok   run self-checks: none
+  ok   messages generated: 3000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 623 received, 623 stored
+  ok   local decision, untouched by the network: median 0.57 ms, 100.0% decided
+  ok   no message beats the link: min 21.73 ms, theory 21.37 ms
+  ok   bandwidth respected: 95148 of 7500000 bytes
+  ok   one-way transit: median 25.51 ms, theory 21.37 ms plus 0.01 ms of queueing
+  ok   no random loss: 0
+S2 hybrid rep06
+  ok   run self-checks: none
+  ok   messages generated: 3000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 624 received, 624 stored
+  ok   local decision, untouched by the network: median 0.53 ms, 100.0% decided
+  ok   no message beats the link: min 21.62 ms, theory 21.37 ms
+  ok   bandwidth respected: 94533 of 7500000 bytes
+  ok   one-way transit: median 25.26 ms, theory 21.37 ms plus 0.01 ms of queueing
+  ok   no random loss: 0
+S2 hybrid rep07
+  ok   run self-checks: none
+  ok   messages generated: 3000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 591 received, 591 stored
+  ok   local decision, untouched by the network: median 0.38 ms, 100.0% decided
+  ok   no message beats the link: min 21.61 ms, theory 21.38 ms
+  ok   bandwidth respected: 90548 of 7500000 bytes
+  ok   one-way transit: median 23.88 ms, theory 21.38 ms plus 0.01 ms of queueing
+  ok   no random loss: 0
+S2 hybrid rep08
+  ok   run self-checks: none
+  ok   messages generated: 3000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 601 received, 601 stored
+  ok   local decision, untouched by the network: median 0.34 ms, 100.0% decided
+  ok   no message beats the link: min 21.66 ms, theory 21.38 ms
+  ok   bandwidth respected: 91202 of 7500000 bytes
+  ok   one-way transit: median 24.48 ms, theory 21.38 ms plus 0.01 ms of queueing
+  ok   no random loss: 0
+S2 hybrid rep09
+  ok   run self-checks: none
+  ok   messages generated: 3000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 615 received, 615 stored
+  ok   local decision, untouched by the network: median 0.42 ms, 100.0% decided
+  ok   no message beats the link: min 21.71 ms, theory 21.37 ms
+  ok   bandwidth respected: 95315 of 7500000 bytes
+  ok   one-way transit: median 24.52 ms, theory 21.37 ms plus 0.01 ms of queueing
+  ok   no random loss: 0
+S2 hybrid rep10
+  ok   run self-checks: none
+  ok   messages generated: 3000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 639 received, 639 stored
+  ok   local decision, untouched by the network: median 0.45 ms, 100.0% decided
+  ok   no message beats the link: min 21.75 ms, theory 21.37 ms
+  ok   bandwidth respected: 95844 of 7500000 bytes
+  ok   one-way transit: median 24.79 ms, theory 21.37 ms plus 0.01 ms of queueing
+  ok   no random loss: 0
+S3 cloud rep01
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 7000 received, 7000 stored
+  ok   no message beats the link: min 21.48 ms, theory 21.27 ms
+  ok   bandwidth respected: 971982 of 7500000 bytes
+  ok   one-way transit: median 23.05 ms, theory 21.27 ms plus 0.10 ms of queueing
+  ok   no random loss: 0
+S3 cloud rep02
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 7000 received, 7000 stored
+  ok   no message beats the link: min 21.47 ms, theory 21.27 ms
+  ok   bandwidth respected: 971942 of 7500000 bytes
+  ok   one-way transit: median 22.72 ms, theory 21.27 ms plus 0.10 ms of queueing
+  ok   no random loss: 0
+S3 cloud rep03
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 7000 received, 7000 stored
+  ok   no message beats the link: min 21.49 ms, theory 21.25 ms
+  ok   bandwidth respected: 971824 of 7500000 bytes
+  ok   one-way transit: median 23.06 ms, theory 21.25 ms plus 0.10 ms of queueing
+  ok   no random loss: 0
+S3 cloud rep04
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 7000 received, 7000 stored
+  ok   no message beats the link: min 21.44 ms, theory 21.27 ms
+  ok   bandwidth respected: 971865 of 7500000 bytes
+  ok   one-way transit: median 22.98 ms, theory 21.27 ms plus 0.10 ms of queueing
+  ok   no random loss: 0
+S3 cloud rep05
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 7000 received, 7000 stored
+  ok   no message beats the link: min 21.51 ms, theory 21.27 ms
+  ok   bandwidth respected: 971979 of 7500000 bytes
+  ok   one-way transit: median 22.86 ms, theory 21.27 ms plus 0.10 ms of queueing
+  ok   no random loss: 0
+S3 cloud rep06
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 7000 received, 7000 stored
+  ok   no message beats the link: min 21.41 ms, theory 21.26 ms
+  ok   bandwidth respected: 971995 of 7500000 bytes
+  ok   one-way transit: median 22.57 ms, theory 21.26 ms plus 0.10 ms of queueing
+  ok   no random loss: 0
+S3 cloud rep07
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 7000 received, 7000 stored
+  ok   no message beats the link: min 21.37 ms, theory 21.26 ms
+  ok   bandwidth respected: 971898 of 7500000 bytes
+  ok   one-way transit: median 22.25 ms, theory 21.26 ms plus 0.10 ms of queueing
+  ok   no random loss: 0
+S3 cloud rep08
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 7000 received, 7000 stored
+  ok   no message beats the link: min 21.44 ms, theory 21.26 ms
+  ok   bandwidth respected: 971790 of 7500000 bytes
+  ok   one-way transit: median 22.77 ms, theory 21.26 ms plus 0.10 ms of queueing
+  ok   no random loss: 0
+S3 cloud rep09
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 7000 received, 7000 stored
+  ok   no message beats the link: min 21.47 ms, theory 21.26 ms
+  ok   bandwidth respected: 971969 of 7500000 bytes
+  ok   one-way transit: median 22.82 ms, theory 21.26 ms plus 0.10 ms of queueing
+  ok   no random loss: 0
+S3 cloud rep10
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 7000 received, 7000 stored
+  ok   no message beats the link: min 21.47 ms, theory 21.26 ms
+  ok   bandwidth respected: 971796 of 7500000 bytes
+  ok   one-way transit: median 23.07 ms, theory 21.26 ms plus 0.10 ms of queueing
+  ok   no random loss: 0
+S3 edge rep01
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 0 received, 0 stored
+  ok   local decision, untouched by the network: median 0.39 ms, 100.0% decided
+  ok   nothing on the WAN: 0 bytes
+S3 edge rep02
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 0 received, 0 stored
+  ok   local decision, untouched by the network: median 0.40 ms, 100.0% decided
+  ok   nothing on the WAN: 0 bytes
+S3 edge rep03
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 0 received, 0 stored
+  ok   local decision, untouched by the network: median 0.74 ms, 100.0% decided
+  ok   nothing on the WAN: 0 bytes
+S3 edge rep04
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 0 received, 0 stored
+  ok   local decision, untouched by the network: median 0.72 ms, 100.0% decided
+  ok   nothing on the WAN: 0 bytes
+S3 edge rep05
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 0 received, 0 stored
+  ok   local decision, untouched by the network: median 0.50 ms, 100.0% decided
+  ok   nothing on the WAN: 0 bytes
+S3 edge rep06
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 0 received, 0 stored
+  ok   local decision, untouched by the network: median 0.46 ms, 100.0% decided
+  ok   nothing on the WAN: 0 bytes
+S3 edge rep07
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 0 received, 0 stored
+  ok   local decision, untouched by the network: median 0.30 ms, 100.0% decided
+  ok   nothing on the WAN: 0 bytes
+S3 edge rep08
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 0 received, 0 stored
+  ok   local decision, untouched by the network: median 0.33 ms, 100.0% decided
+  ok   nothing on the WAN: 0 bytes
+S3 edge rep09
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 0 received, 0 stored
+  ok   local decision, untouched by the network: median 0.39 ms, 100.0% decided
+  ok   nothing on the WAN: 0 bytes
+S3 edge rep10
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 0 received, 0 stored
+  ok   local decision, untouched by the network: median 0.76 ms, 100.0% decided
+  ok   nothing on the WAN: 0 bytes
+S3 hybrid rep01
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 1281 received, 1281 stored
+  ok   local decision, untouched by the network: median 0.47 ms, 100.0% decided
+  ok   no message beats the link: min 21.63 ms, theory 21.36 ms
+  ok   bandwidth respected: 194516 of 7500000 bytes
+  ok   one-way transit: median 24.20 ms, theory 21.36 ms plus 0.02 ms of queueing
+  ok   no random loss: 0
+S3 hybrid rep02
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 1328 received, 1328 stored
+  ok   local decision, untouched by the network: median 0.41 ms, 100.0% decided
+  ok   no message beats the link: min 21.65 ms, theory 21.37 ms
+  ok   bandwidth respected: 209692 of 7500000 bytes
+  ok   one-way transit: median 23.65 ms, theory 21.37 ms plus 0.02 ms of queueing
+  ok   no random loss: 0
+S3 hybrid rep03
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 1216 received, 1216 stored
+  ok   local decision, untouched by the network: median 0.75 ms, 100.0% decided
+  ok   no message beats the link: min 21.66 ms, theory 21.37 ms
+  ok   bandwidth respected: 181514 of 7500000 bytes
+  ok   one-way transit: median 24.52 ms, theory 21.37 ms plus 0.02 ms of queueing
+  ok   no random loss: 0
+S3 hybrid rep04
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 1283 received, 1283 stored
+  ok   local decision, untouched by the network: median 0.74 ms, 100.0% decided
+  ok   no message beats the link: min 21.64 ms, theory 21.37 ms
+  ok   bandwidth respected: 193377 of 7500000 bytes
+  ok   one-way transit: median 24.57 ms, theory 21.37 ms plus 0.02 ms of queueing
+  ok   no random loss: 0
+S3 hybrid rep05
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 1283 received, 1283 stored
+  ok   local decision, untouched by the network: median 0.47 ms, 100.0% decided
+  ok   no message beats the link: min 21.59 ms, theory 21.37 ms
+  ok   bandwidth respected: 199527 of 7500000 bytes
+  ok   one-way transit: median 24.60 ms, theory 21.37 ms plus 0.02 ms of queueing
+  ok   no random loss: 0
+S3 hybrid rep06
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 1253 received, 1253 stored
+  ok   local decision, untouched by the network: median 0.44 ms, 100.0% decided
+  ok   no message beats the link: min 21.64 ms, theory 21.37 ms
+  ok   bandwidth respected: 187980 of 7500000 bytes
+  ok   one-way transit: median 24.26 ms, theory 21.37 ms plus 0.02 ms of queueing
+  ok   no random loss: 0
+S3 hybrid rep07
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 1206 received, 1206 stored
+  ok   local decision, untouched by the network: median 0.39 ms, 100.0% decided
+  ok   no message beats the link: min 21.61 ms, theory 21.36 ms
+  ok   bandwidth respected: 186067 of 7500000 bytes
+  ok   one-way transit: median 24.26 ms, theory 21.36 ms plus 0.02 ms of queueing
+  ok   no random loss: 0
+S3 hybrid rep08
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 1216 received, 1216 stored
+  ok   local decision, untouched by the network: median 0.40 ms, 100.0% decided
+  ok   no message beats the link: min 21.61 ms, theory 21.37 ms
+  ok   bandwidth respected: 183753 of 7500000 bytes
+  ok   one-way transit: median 24.32 ms, theory 21.37 ms plus 0.02 ms of queueing
+  ok   no random loss: 0
+S3 hybrid rep09
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 1259 received, 1259 stored
+  ok   local decision, untouched by the network: median 0.73 ms, 100.0% decided
+  ok   no message beats the link: min 21.63 ms, theory 21.34 ms
+  ok   bandwidth respected: 194291 of 7500000 bytes
+  ok   one-way transit: median 24.68 ms, theory 21.34 ms plus 0.02 ms of queueing
+  ok   no random loss: 0
+S3 hybrid rep10
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 1291 received, 1291 stored
+  ok   local decision, untouched by the network: median 0.46 ms, 100.0% decided
+  ok   no message beats the link: min 21.66 ms, theory 21.37 ms
+  ok   bandwidth respected: 194015 of 7500000 bytes
+  ok   one-way transit: median 24.87 ms, theory 21.37 ms plus 0.02 ms of queueing
+  ok   no random loss: 0
+S4 cloud rep01
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 7000 received, 7000 stored
+  ok   no message beats the link: min 201.44 ms, theory 201.26 ms
+  ok   bandwidth respected: 971933 of 7500000 bytes
+  ok   one-way transit: median 202.75 ms, theory 201.26 ms plus 0.10 ms of queueing
+  ok   no random loss: 0
+S4 cloud rep02
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 7000 received, 7000 stored
+  ok   no message beats the link: min 201.46 ms, theory 201.27 ms
+  ok   bandwidth respected: 971957 of 7500000 bytes
+  ok   one-way transit: median 202.66 ms, theory 201.27 ms plus 0.10 ms of queueing
+  ok   no random loss: 0
+S4 cloud rep03
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 7000 received, 7000 stored
+  ok   no message beats the link: min 201.42 ms, theory 201.26 ms
+  ok   bandwidth respected: 971951 of 7500000 bytes
+  ok   one-way transit: median 202.89 ms, theory 201.26 ms plus 0.10 ms of queueing
+  ok   no random loss: 0
+S4 cloud rep04
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 7000 received, 7000 stored
+  ok   no message beats the link: min 201.50 ms, theory 201.26 ms
+  ok   bandwidth respected: 972007 of 7500000 bytes
+  ok   one-way transit: median 203.02 ms, theory 201.26 ms plus 0.10 ms of queueing
+  ok   no random loss: 0
+S4 cloud rep05
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 7000 received, 7000 stored
+  ok   no message beats the link: min 201.40 ms, theory 201.26 ms
+  ok   bandwidth respected: 971806 of 7500000 bytes
+  ok   one-way transit: median 202.55 ms, theory 201.26 ms plus 0.10 ms of queueing
+  ok   no random loss: 0
+S4 cloud rep06
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 7000 received, 7000 stored
+  ok   no message beats the link: min 201.46 ms, theory 201.26 ms
+  ok   bandwidth respected: 971894 of 7500000 bytes
+  ok   one-way transit: median 202.96 ms, theory 201.26 ms plus 0.10 ms of queueing
+  ok   no random loss: 0
+S4 cloud rep07
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 7000 received, 7000 stored
+  ok   no message beats the link: min 201.41 ms, theory 201.26 ms
+  ok   bandwidth respected: 971896 of 7500000 bytes
+  ok   one-way transit: median 202.78 ms, theory 201.26 ms plus 0.10 ms of queueing
+  ok   no random loss: 0
+S4 cloud rep08
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 7000 received, 7000 stored
+  ok   no message beats the link: min 201.46 ms, theory 201.26 ms
+  ok   bandwidth respected: 971882 of 7500000 bytes
+  ok   one-way transit: median 202.87 ms, theory 201.26 ms plus 0.10 ms of queueing
+  ok   no random loss: 0
+S4 cloud rep09
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 7000 received, 7000 stored
+  ok   no message beats the link: min 201.48 ms, theory 201.26 ms
+  ok   bandwidth respected: 972034 of 7500000 bytes
+  ok   one-way transit: median 202.90 ms, theory 201.26 ms plus 0.10 ms of queueing
+  ok   no random loss: 0
+S4 cloud rep10
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 7000 received, 7000 stored
+  ok   no message beats the link: min 201.44 ms, theory 201.26 ms
+  ok   bandwidth respected: 971924 of 7500000 bytes
+  ok   one-way transit: median 202.78 ms, theory 201.26 ms plus 0.10 ms of queueing
+  ok   no random loss: 0
+S4 edge rep01
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 0 received, 0 stored
+  ok   local decision, untouched by the network: median 0.64 ms, 100.0% decided
+  ok   nothing on the WAN: 0 bytes
+S4 edge rep02
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 0 received, 0 stored
+  ok   local decision, untouched by the network: median 0.43 ms, 100.0% decided
+  ok   nothing on the WAN: 0 bytes
+S4 edge rep03
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 0 received, 0 stored
+  ok   local decision, untouched by the network: median 0.66 ms, 100.0% decided
+  ok   nothing on the WAN: 0 bytes
+S4 edge rep04
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 0 received, 0 stored
+  ok   local decision, untouched by the network: median 0.74 ms, 100.0% decided
+  ok   nothing on the WAN: 0 bytes
+S4 edge rep05
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 0 received, 0 stored
+  ok   local decision, untouched by the network: median 0.31 ms, 100.0% decided
+  ok   nothing on the WAN: 0 bytes
+S4 edge rep06
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 0 received, 0 stored
+  ok   local decision, untouched by the network: median 0.73 ms, 100.0% decided
+  ok   nothing on the WAN: 0 bytes
+S4 edge rep07
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 0 received, 0 stored
+  ok   local decision, untouched by the network: median 0.34 ms, 100.0% decided
+  ok   nothing on the WAN: 0 bytes
+S4 edge rep08
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 0 received, 0 stored
+  ok   local decision, untouched by the network: median 0.61 ms, 100.0% decided
+  ok   nothing on the WAN: 0 bytes
+S4 edge rep09
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 0 received, 0 stored
+  ok   local decision, untouched by the network: median 0.66 ms, 100.0% decided
+  ok   nothing on the WAN: 0 bytes
+S4 edge rep10
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 0 received, 0 stored
+  ok   local decision, untouched by the network: median 0.71 ms, 100.0% decided
+  ok   nothing on the WAN: 0 bytes
+S4 hybrid rep01
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 1281 received, 1281 stored
+  ok   local decision, untouched by the network: median 0.34 ms, 100.0% decided
+  ok   no message beats the link: min 201.58 ms, theory 201.37 ms
+  ok   bandwidth respected: 194541 of 7500000 bytes
+  ok   one-way transit: median 203.00 ms, theory 201.37 ms plus 0.02 ms of queueing
+  ok   no random loss: 0
+S4 hybrid rep02
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 1328 received, 1328 stored
+  ok   local decision, untouched by the network: median 0.39 ms, 100.0% decided
+  ok   no message beats the link: min 201.62 ms, theory 201.37 ms
+  ok   bandwidth respected: 209695 of 7500000 bytes
+  ok   one-way transit: median 203.82 ms, theory 201.37 ms plus 0.02 ms of queueing
+  ok   no random loss: 0
+S4 hybrid rep03
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 1216 received, 1216 stored
+  ok   local decision, untouched by the network: median 0.66 ms, 100.0% decided
+  ok   no message beats the link: min 201.65 ms, theory 201.37 ms
+  ok   bandwidth respected: 181501 of 7500000 bytes
+  ok   one-way transit: median 204.39 ms, theory 201.37 ms plus 0.02 ms of queueing
+  ok   no random loss: 0
+S4 hybrid rep04
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 1283 received, 1283 stored
+  ok   local decision, untouched by the network: median 0.79 ms, 100.0% decided
+  ok   no message beats the link: min 201.71 ms, theory 201.36 ms
+  ok   bandwidth respected: 193444 of 7500000 bytes
+  ok   one-way transit: median 204.82 ms, theory 201.36 ms plus 0.02 ms of queueing
+  ok   no random loss: 0
+S4 hybrid rep05
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 1283 received, 1283 stored
+  ok   local decision, untouched by the network: median 0.35 ms, 100.0% decided
+  ok   no message beats the link: min 201.59 ms, theory 201.37 ms
+  ok   bandwidth respected: 199538 of 7500000 bytes
+  ok   one-way transit: median 203.42 ms, theory 201.37 ms plus 0.02 ms of queueing
+  ok   no random loss: 0
+S4 hybrid rep06
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 1253 received, 1253 stored
+  ok   local decision, untouched by the network: median 0.70 ms, 100.0% decided
+  ok   no message beats the link: min 201.65 ms, theory 201.37 ms
+  ok   bandwidth respected: 187985 of 7500000 bytes
+  ok   one-way transit: median 204.66 ms, theory 201.37 ms plus 0.02 ms of queueing
+  ok   no random loss: 0
+S4 hybrid rep07
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 1206 received, 1206 stored
+  ok   local decision, untouched by the network: median 0.35 ms, 100.0% decided
+  ok   no message beats the link: min 201.62 ms, theory 201.37 ms
+  ok   bandwidth respected: 186097 of 7500000 bytes
+  ok   one-way transit: median 203.88 ms, theory 201.37 ms plus 0.02 ms of queueing
+  ok   no random loss: 0
+S4 hybrid rep08
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 1216 received, 1216 stored
+  ok   local decision, untouched by the network: median 0.36 ms, 100.0% decided
+  ok   no message beats the link: min 201.62 ms, theory 201.36 ms
+  ok   bandwidth respected: 183745 of 7500000 bytes
+  ok   one-way transit: median 204.08 ms, theory 201.36 ms plus 0.02 ms of queueing
+  ok   no random loss: 0
+S4 hybrid rep09
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 1259 received, 1259 stored
+  ok   local decision, untouched by the network: median 0.47 ms, 100.0% decided
+  ok   no message beats the link: min 201.66 ms, theory 201.37 ms
+  ok   bandwidth respected: 194295 of 7500000 bytes
+  ok   one-way transit: median 204.53 ms, theory 201.37 ms plus 0.02 ms of queueing
+  ok   no random loss: 0
+S4 hybrid rep10
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 1291 received, 1291 stored
+  ok   local decision, untouched by the network: median 0.71 ms, 100.0% decided
+  ok   no message beats the link: min 201.64 ms, theory 201.37 ms
+  ok   bandwidth respected: 194005 of 7500000 bytes
+  ok   one-way transit: median 204.70 ms, theory 201.37 ms plus 0.02 ms of queueing
+  ok   no random loss: 0
+S5 cloud rep01
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 6655 received, 6655 stored
+  ok   no message beats the link: min 21.39 ms, theory 21.26 ms
+  ok   bandwidth respected: 971972 of 7500000 bytes
+  ok   one-way transit: median 22.79 ms, theory 21.26 ms plus 0.10 ms of queueing
+  ok   loss rate: 4.77% of 6000
+S5 cloud rep02
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 6663 received, 6663 stored
+  ok   no message beats the link: min 21.46 ms, theory 21.27 ms
+  ok   bandwidth respected: 971896 of 7500000 bytes
+  ok   one-way transit: median 22.66 ms, theory 21.27 ms plus 0.10 ms of queueing
+  ok   loss rate: 4.90% of 6000
+S5 cloud rep03
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 6667 received, 6667 stored
+  ok   no message beats the link: min 21.50 ms, theory 21.26 ms
+  ok   bandwidth respected: 971924 of 7500000 bytes
+  ok   one-way transit: median 23.21 ms, theory 21.26 ms plus 0.10 ms of queueing
+  ok   loss rate: 4.78% of 6000
+S5 cloud rep04
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 6638 received, 6638 stored
+  ok   no message beats the link: min 21.48 ms, theory 21.26 ms
+  ok   bandwidth respected: 972079 of 7500000 bytes
+  ok   one-way transit: median 23.16 ms, theory 21.26 ms plus 0.10 ms of queueing
+  ok   loss rate: 4.95% of 6000
+S5 cloud rep05
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 6655 received, 6655 stored
+  ok   no message beats the link: min 21.41 ms, theory 21.26 ms
+  ok   bandwidth respected: 971996 of 7500000 bytes
+  ok   one-way transit: median 22.62 ms, theory 21.26 ms plus 0.10 ms of queueing
+  ok   loss rate: 4.85% of 6000
+S5 cloud rep06
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 6668 received, 6668 stored
+  ok   no message beats the link: min 21.49 ms, theory 21.26 ms
+  ok   bandwidth respected: 972028 of 7500000 bytes
+  ok   one-way transit: median 22.77 ms, theory 21.26 ms plus 0.10 ms of queueing
+  ok   loss rate: 4.60% of 6000
+S5 cloud rep07
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 6652 received, 6652 stored
+  ok   no message beats the link: min 21.47 ms, theory 21.26 ms
+  ok   bandwidth respected: 971907 of 7500000 bytes
+  ok   one-way transit: median 22.94 ms, theory 21.26 ms plus 0.10 ms of queueing
+  ok   loss rate: 4.78% of 6000
+S5 cloud rep08
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 6642 received, 6642 stored
+  ok   no message beats the link: min 21.47 ms, theory 21.26 ms
+  ok   bandwidth respected: 971788 of 7500000 bytes
+  ok   one-way transit: median 22.83 ms, theory 21.26 ms plus 0.10 ms of queueing
+  ok   loss rate: 5.12% of 6000
+S5 cloud rep09
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 6620 received, 6620 stored
+  ok   no message beats the link: min 21.47 ms, theory 21.26 ms
+  ok   bandwidth respected: 971850 of 7500000 bytes
+  ok   one-way transit: median 22.80 ms, theory 21.26 ms plus 0.10 ms of queueing
+  ok   loss rate: 5.37% of 6000
+S5 cloud rep10
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 6637 received, 6637 stored
+  ok   no message beats the link: min 21.49 ms, theory 21.26 ms
+  ok   bandwidth respected: 971915 of 7500000 bytes
+  ok   one-way transit: median 23.05 ms, theory 21.26 ms plus 0.10 ms of queueing
+  ok   loss rate: 5.03% of 6000
+S5 edge rep01
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 0 received, 0 stored
+  ok   local decision, untouched by the network: median 0.42 ms, 100.0% decided
+  ok   nothing on the WAN: 0 bytes
+S5 edge rep02
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 0 received, 0 stored
+  ok   local decision, untouched by the network: median 0.39 ms, 100.0% decided
+  ok   nothing on the WAN: 0 bytes
+S5 edge rep03
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 0 received, 0 stored
+  ok   local decision, untouched by the network: median 0.75 ms, 100.0% decided
+  ok   nothing on the WAN: 0 bytes
+S5 edge rep04
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 0 received, 0 stored
+  ok   local decision, untouched by the network: median 0.63 ms, 100.0% decided
+  ok   nothing on the WAN: 0 bytes
+S5 edge rep05
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 0 received, 0 stored
+  ok   local decision, untouched by the network: median 0.32 ms, 100.0% decided
+  ok   nothing on the WAN: 0 bytes
+S5 edge rep06
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 0 received, 0 stored
+  ok   local decision, untouched by the network: median 0.67 ms, 100.0% decided
+  ok   nothing on the WAN: 0 bytes
+S5 edge rep07
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 0 received, 0 stored
+  ok   local decision, untouched by the network: median 0.51 ms, 100.0% decided
+  ok   nothing on the WAN: 0 bytes
+S5 edge rep08
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 0 received, 0 stored
+  ok   local decision, untouched by the network: median 0.48 ms, 100.0% decided
+  ok   nothing on the WAN: 0 bytes
+S5 edge rep09
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 0 received, 0 stored
+  ok   local decision, untouched by the network: median 0.78 ms, 100.0% decided
+  ok   nothing on the WAN: 0 bytes
+S5 edge rep10
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 0 received, 0 stored
+  ok   local decision, untouched by the network: median 0.45 ms, 100.0% decided
+  ok   nothing on the WAN: 0 bytes
+S5 hybrid rep01
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 1221 received, 1221 stored
+  ok   local decision, untouched by the network: median 0.42 ms, 100.0% decided
+  ok   no message beats the link: min 21.63 ms, theory 21.38 ms
+  ok   bandwidth respected: 194540 of 7500000 bytes
+  ok   one-way transit: median 24.21 ms, theory 21.38 ms plus 0.02 ms of queueing
+  ok   loss rate: 4.24% of 1085
+S5 hybrid rep02
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 1263 received, 1263 stored
+  ok   local decision, untouched by the network: median 0.38 ms, 100.0% decided
+  ok   no message beats the link: min 21.58 ms, theory 21.37 ms
+  ok   bandwidth respected: 209735 of 7500000 bytes
+  ok   one-way transit: median 23.92 ms, theory 21.37 ms plus 0.02 ms of queueing
+  ok   loss rate: 4.98% of 1164
+S5 hybrid rep03
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 1152 received, 1152 stored
+  ok   local decision, untouched by the network: median 0.65 ms, 100.0% decided
+  ok   no message beats the link: min 21.64 ms, theory 21.37 ms
+  ok   bandwidth respected: 181508 of 7500000 bytes
+  ok   one-way transit: median 24.52 ms, theory 21.37 ms plus 0.02 ms of queueing
+  ok   loss rate: 5.31% of 1017
+S5 hybrid rep04
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 1214 received, 1214 stored
+  ok   local decision, untouched by the network: median 0.59 ms, 100.0% decided
+  ok   no message beats the link: min 21.65 ms, theory 21.37 ms
+  ok   bandwidth respected: 193391 of 7500000 bytes
+  ok   one-way transit: median 24.35 ms, theory 21.37 ms plus 0.02 ms of queueing
+  ok   loss rate: 5.38% of 1079
+S5 hybrid rep05
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 1230 received, 1230 stored
+  ok   local decision, untouched by the network: median 0.34 ms, 100.0% decided
+  ok   no message beats the link: min 21.61 ms, theory 21.37 ms
+  ok   bandwidth respected: 199465 of 7500000 bytes
+  ok   one-way transit: median 23.30 ms, theory 21.37 ms plus 0.02 ms of queueing
+  ok   loss rate: 3.78% of 1111
+S5 hybrid rep06
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 1182 received, 1182 stored
+  ok   local decision, untouched by the network: median 0.67 ms, 100.0% decided
+  ok   no message beats the link: min 21.64 ms, theory 21.37 ms
+  ok   bandwidth respected: 187986 of 7500000 bytes
+  ok   one-way transit: median 24.62 ms, theory 21.37 ms plus 0.02 ms of queueing
+  ok   loss rate: 5.42% of 1051
+S5 hybrid rep07
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 1148 received, 1148 stored
+  ok   local decision, untouched by the network: median 0.42 ms, 100.0% decided
+  ok   no message beats the link: min 21.64 ms, theory 21.38 ms
+  ok   bandwidth respected: 186068 of 7500000 bytes
+  ok   one-way transit: median 24.55 ms, theory 21.38 ms plus 0.02 ms of queueing
+  ok   loss rate: 4.41% of 1042
+S5 hybrid rep08
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 1156 received, 1156 stored
+  ok   local decision, untouched by the network: median 0.42 ms, 100.0% decided
+  ok   no message beats the link: min 21.61 ms, theory 21.37 ms
+  ok   bandwidth respected: 183741 of 7500000 bytes
+  ok   one-way transit: median 24.31 ms, theory 21.37 ms plus 0.02 ms of queueing
+  ok   loss rate: 4.96% of 1029
+S5 hybrid rep09
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 1185 received, 1185 stored
+  ok   local decision, untouched by the network: median 0.80 ms, 100.0% decided
+  ok   no message beats the link: min 21.70 ms, theory 21.38 ms
+  ok   bandwidth respected: 194282 of 7500000 bytes
+  ok   one-way transit: median 24.83 ms, theory 21.38 ms plus 0.02 ms of queueing
+  ok   loss rate: 5.89% of 1086
+S5 hybrid rep10
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 1231 received, 1231 stored
+  ok   local decision, untouched by the network: median 0.78 ms, 100.0% decided
+  ok   no message beats the link: min 21.69 ms, theory 21.37 ms
+  ok   bandwidth respected: 193998 of 7500000 bytes
+  ok   one-way transit: median 25.09 ms, theory 21.37 ms plus 0.02 ms of queueing
+  ok   loss rate: 4.80% of 1084
+S6 cloud rep01
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 3700 received, 3708 stored
+  ok   no message beats the link: min 10296.89 ms, theory 39.75 ms
+  ok   bandwidth respected: 479978 of 480000 bytes
+  ok   saturated link is fully used: offered load 202%
+  ok   no random loss: 0
+S6 cloud rep02
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 3702 received, 3709 stored
+  ok   no message beats the link: min 10289.38 ms, theory 39.75 ms
+  ok   bandwidth respected: 479955 of 480000 bytes
+  ok   saturated link is fully used: offered load 202%
+  ok   no random loss: 0
+S6 cloud rep03
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 3701 received, 3707 stored
+  ok   no message beats the link: min 10293.10 ms, theory 39.75 ms
+  ok   bandwidth respected: 479945 of 480000 bytes
+  ok   saturated link is fully used: offered load 202%
+  ok   no random loss: 0
+S6 cloud rep04
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 3702 received, 3710 stored
+  ok   no message beats the link: min 10292.37 ms, theory 39.75 ms
+  ok   bandwidth respected: 479927 of 480000 bytes
+  ok   saturated link is fully used: offered load 202%
+  ok   no random loss: 0
+S6 cloud rep05
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 3701 received, 3708 stored
+  ok   no message beats the link: min 10288.11 ms, theory 39.75 ms
+  ok   bandwidth respected: 479953 of 480000 bytes
+  ok   saturated link is fully used: offered load 202%
+  ok   no random loss: 0
+S6 cloud rep06
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 3702 received, 3710 stored
+  ok   no message beats the link: min 10292.00 ms, theory 39.75 ms
+  ok   bandwidth respected: 479976 of 480000 bytes
+  ok   saturated link is fully used: offered load 202%
+  ok   no random loss: 0
+S6 cloud rep07
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 3701 received, 3707 stored
+  ok   no message beats the link: min 10292.87 ms, theory 39.75 ms
+  ok   bandwidth respected: 480008 of 480000 bytes
+  ok   saturated link is fully used: offered load 202%
+  ok   no random loss: 0
+S6 cloud rep08
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 3701 received, 3707 stored
+  ok   no message beats the link: min 10299.23 ms, theory 39.62 ms
+  ok   bandwidth respected: 480118 of 480000 bytes
+  ok   saturated link is fully used: offered load 202%
+  ok   no random loss: 0
+S6 cloud rep09
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 3700 received, 3708 stored
+  ok   no message beats the link: min 10299.03 ms, theory 39.75 ms
+  ok   bandwidth respected: 479854 of 480000 bytes
+  ok   saturated link is fully used: offered load 202%
+  ok   no random loss: 0
+S6 cloud rep10
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 3700 received, 3708 stored
+  ok   no message beats the link: min 10297.34 ms, theory 39.75 ms
+  ok   bandwidth respected: 480091 of 480000 bytes
+  ok   saturated link is fully used: offered load 202%
+  ok   no random loss: 0
+S6 edge rep01
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 0 received, 0 stored
+  ok   local decision, untouched by the network: median 0.74 ms, 100.0% decided
+  ok   nothing on the WAN: 0 bytes
+S6 edge rep02
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 0 received, 0 stored
+  ok   local decision, untouched by the network: median 0.38 ms, 100.0% decided
+  ok   nothing on the WAN: 0 bytes
+S6 edge rep03
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 0 received, 0 stored
+  ok   local decision, untouched by the network: median 0.51 ms, 100.0% decided
+  ok   nothing on the WAN: 0 bytes
+S6 edge rep04
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 0 received, 0 stored
+  ok   local decision, untouched by the network: median 0.42 ms, 100.0% decided
+  ok   nothing on the WAN: 0 bytes
+S6 edge rep05
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 0 received, 0 stored
+  ok   local decision, untouched by the network: median 0.33 ms, 100.0% decided
+  ok   nothing on the WAN: 0 bytes
+S6 edge rep06
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 0 received, 0 stored
+  ok   local decision, untouched by the network: median 0.67 ms, 100.0% decided
+  ok   nothing on the WAN: 0 bytes
+S6 edge rep07
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 0 received, 0 stored
+  ok   local decision, untouched by the network: median 0.43 ms, 100.0% decided
+  ok   nothing on the WAN: 0 bytes
+S6 edge rep08
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 0 received, 0 stored
+  ok   local decision, untouched by the network: median 0.39 ms, 100.0% decided
+  ok   nothing on the WAN: 0 bytes
+S6 edge rep09
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 0 received, 0 stored
+  ok   local decision, untouched by the network: median 0.69 ms, 100.0% decided
+  ok   nothing on the WAN: 0 bytes
+S6 edge rep10
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 0 received, 0 stored
+  ok   local decision, untouched by the network: median 0.78 ms, 100.0% decided
+  ok   nothing on the WAN: 0 bytes
+S6 hybrid rep01
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 1281 received, 1281 stored
+  ok   local decision, untouched by the network: median 0.39 ms, 100.0% decided
+  ok   no message beats the link: min 42.03 ms, theory 41.38 ms
+  ok   bandwidth respected: 194544 of 480000 bytes
+  ok   one-way transit: median 47.38 ms, theory 41.38 ms plus 7.64 ms of queueing
+  ok   no random loss: 0
+S6 hybrid rep02
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 1328 received, 1328 stored
+  ok   local decision, untouched by the network: median 0.39 ms, 100.0% decided
+  ok   no message beats the link: min 41.87 ms, theory 41.38 ms
+  ok   bandwidth respected: 209703 of 480000 bytes
+  ok   one-way transit: median 48.26 ms, theory 41.38 ms plus 8.74 ms of queueing
+  ok   no random loss: 0
+S6 hybrid rep03
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 1216 received, 1216 stored
+  ok   local decision, untouched by the network: median 0.67 ms, 100.0% decided
+  ok   no message beats the link: min 42.10 ms, theory 41.38 ms
+  ok   bandwidth respected: 181363 of 480000 bytes
+  ok   one-way transit: median 48.41 ms, theory 41.38 ms plus 6.79 ms of queueing
+  ok   no random loss: 0
+S6 hybrid rep04
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 1283 received, 1283 stored
+  ok   local decision, untouched by the network: median 0.29 ms, 100.0% decided
+  ok   no message beats the link: min 41.85 ms, theory 41.38 ms
+  ok   bandwidth respected: 193397 of 480000 bytes
+  ok   one-way transit: median 47.16 ms, theory 41.38 ms plus 7.56 ms of queueing
+  ok   no random loss: 0
+S6 hybrid rep05
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 1283 received, 1283 stored
+  ok   local decision, untouched by the network: median 0.34 ms, 100.0% decided
+  ok   no message beats the link: min 41.85 ms, theory 41.38 ms
+  ok   bandwidth respected: 199520 of 480000 bytes
+  ok   one-way transit: median 47.30 ms, theory 41.38 ms plus 7.98 ms of queueing
+  ok   no random loss: 0
+S6 hybrid rep06
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 1253 received, 1253 stored
+  ok   local decision, untouched by the network: median 0.67 ms, 100.0% decided
+  ok   no message beats the link: min 42.04 ms, theory 41.38 ms
+  ok   bandwidth respected: 188000 of 480000 bytes
+  ok   one-way transit: median 47.93 ms, theory 41.38 ms plus 7.20 ms of queueing
+  ok   no random loss: 0
+S6 hybrid rep07
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 1206 received, 1206 stored
+  ok   local decision, untouched by the network: median 0.36 ms, 100.0% decided
+  ok   no message beats the link: min 42.01 ms, theory 41.38 ms
+  ok   bandwidth respected: 186064 of 480000 bytes
+  ok   one-way transit: median 47.32 ms, theory 41.38 ms plus 7.07 ms of queueing
+  ok   no random loss: 0
+S6 hybrid rep08
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 1216 received, 1216 stored
+  ok   local decision, untouched by the network: median 0.66 ms, 100.0% decided
+  ok   no message beats the link: min 41.88 ms, theory 41.38 ms
+  ok   bandwidth respected: 183715 of 480000 bytes
+  ok   one-way transit: median 48.00 ms, theory 41.38 ms plus 6.92 ms of queueing
+  ok   no random loss: 0
+S6 hybrid rep09
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 1259 received, 1259 stored
+  ok   local decision, untouched by the network: median 0.88 ms, 100.0% decided
+  ok   no message beats the link: min 41.94 ms, theory 41.38 ms
+  ok   bandwidth respected: 194093 of 480000 bytes
+  ok   one-way transit: median 49.50 ms, theory 41.38 ms plus 7.60 ms of queueing
+  ok   no random loss: 0
+S6 hybrid rep10
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 1291 received, 1291 stored
+  ok   local decision, untouched by the network: median 0.78 ms, 100.0% decided
+  ok   no message beats the link: min 41.88 ms, theory 41.25 ms
+  ok   bandwidth respected: 193976 of 480000 bytes
+  ok   one-way transit: median 48.84 ms, theory 41.25 ms plus 7.58 ms of queueing
+  ok   no random loss: 0
+S7 cloud rep01
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 7000 received, 7000 stored
+  ok   no message beats the link: min 21.46 ms, theory 21.26 ms
+  ok   bandwidth respected: 971907 of 7500000 bytes
+  ok   no random loss: 0
+  ok   cloud receives nothing during the outage: 0
+  ok   backlog fully recovered: 3000 of 3000
+  ok   recovery time: 3.91 s, theory 3.91 s
+S7 cloud rep02
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 7000 received, 7000 stored
+  ok   no message beats the link: min 21.44 ms, theory 21.26 ms
+  ok   bandwidth respected: 971944 of 7500000 bytes
+  ok   no random loss: 0
+  ok   cloud receives nothing during the outage: 0
+  ok   backlog fully recovered: 3000 of 3000
+  ok   recovery time: 3.91 s, theory 3.91 s
+S7 cloud rep03
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 7000 received, 7000 stored
+  ok   no message beats the link: min 21.49 ms, theory 21.26 ms
+  ok   bandwidth respected: 971915 of 7500000 bytes
+  ok   no random loss: 0
+  ok   cloud receives nothing during the outage: 0
+  ok   backlog fully recovered: 3000 of 3000
+  ok   recovery time: 3.92 s, theory 3.91 s
+S7 cloud rep04
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 7000 received, 7000 stored
+  ok   no message beats the link: min 21.40 ms, theory 21.27 ms
+  ok   bandwidth respected: 971928 of 7500000 bytes
+  ok   no random loss: 0
+  ok   cloud receives nothing during the outage: 0
+  ok   backlog fully recovered: 3000 of 3000
+  ok   recovery time: 3.91 s, theory 3.91 s
+S7 cloud rep05
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 7000 received, 7000 stored
+  ok   no message beats the link: min 21.45 ms, theory 21.26 ms
+  ok   bandwidth respected: 972064 of 7500000 bytes
+  ok   no random loss: 0
+  ok   cloud receives nothing during the outage: 0
+  ok   backlog fully recovered: 3000 of 3000
+  ok   recovery time: 3.91 s, theory 3.91 s
+S7 cloud rep06
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 7000 received, 7000 stored
+  ok   no message beats the link: min 21.50 ms, theory 21.26 ms
+  ok   bandwidth respected: 972006 of 7500000 bytes
+  ok   no random loss: 0
+  ok   cloud receives nothing during the outage: 0
+  ok   backlog fully recovered: 3000 of 3000
+  ok   recovery time: 3.93 s, theory 3.91 s
+S7 cloud rep07
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 7000 received, 7000 stored
+  ok   no message beats the link: min 21.46 ms, theory 21.27 ms
+  ok   bandwidth respected: 971905 of 7500000 bytes
+  ok   no random loss: 0
+  ok   cloud receives nothing during the outage: 0
+  ok   backlog fully recovered: 3000 of 3000
+  ok   recovery time: 3.93 s, theory 3.91 s
+S7 cloud rep08
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 7000 received, 7000 stored
+  ok   no message beats the link: min 21.47 ms, theory 21.26 ms
+  ok   bandwidth respected: 971845 of 7500000 bytes
+  ok   no random loss: 0
+  ok   cloud receives nothing during the outage: 0
+  ok   backlog fully recovered: 3000 of 3000
+  ok   recovery time: 3.92 s, theory 3.91 s
+S7 cloud rep09
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 7000 received, 7000 stored
+  ok   no message beats the link: min 21.54 ms, theory 21.26 ms
+  ok   bandwidth respected: 971925 of 7500000 bytes
+  ok   no random loss: 0
+  ok   cloud receives nothing during the outage: 0
+  ok   backlog fully recovered: 3000 of 3000
+  ok   recovery time: 3.92 s, theory 3.91 s
+S7 cloud rep10
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 7000 received, 7000 stored
+  ok   no message beats the link: min 21.50 ms, theory 21.26 ms
+  ok   bandwidth respected: 972008 of 7500000 bytes
+  ok   no random loss: 0
+  ok   cloud receives nothing during the outage: 0
+  ok   backlog fully recovered: 2999 of 2999
+  ok   recovery time: 3.91 s, theory 3.91 s
+S7 edge rep01
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 0 received, 0 stored
+  ok   local decision, untouched by the network: median 0.57 ms, 100.0% decided
+  ok   nothing on the WAN: 0 bytes
+S7 edge rep02
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 0 received, 0 stored
+  ok   local decision, untouched by the network: median 0.56 ms, 100.0% decided
+  ok   nothing on the WAN: 0 bytes
+S7 edge rep03
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 0 received, 0 stored
+  ok   local decision, untouched by the network: median 0.68 ms, 100.0% decided
+  ok   nothing on the WAN: 0 bytes
+S7 edge rep04
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 0 received, 0 stored
+  ok   local decision, untouched by the network: median 0.37 ms, 100.0% decided
+  ok   nothing on the WAN: 0 bytes
+S7 edge rep05
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 0 received, 0 stored
+  ok   local decision, untouched by the network: median 0.49 ms, 100.0% decided
+  ok   nothing on the WAN: 0 bytes
+S7 edge rep06
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 0 received, 0 stored
+  ok   local decision, untouched by the network: median 0.66 ms, 100.0% decided
+  ok   nothing on the WAN: 0 bytes
+S7 edge rep07
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 0 received, 0 stored
+  ok   local decision, untouched by the network: median 0.38 ms, 100.0% decided
+  ok   nothing on the WAN: 0 bytes
+S7 edge rep08
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 0 received, 0 stored
+  ok   local decision, untouched by the network: median 0.50 ms, 100.0% decided
+  ok   nothing on the WAN: 0 bytes
+S7 edge rep09
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 0 received, 0 stored
+  ok   local decision, untouched by the network: median 0.81 ms, 100.0% decided
+  ok   nothing on the WAN: 0 bytes
+S7 edge rep10
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 0 received, 0 stored
+  ok   local decision, untouched by the network: median 0.76 ms, 100.0% decided
+  ok   nothing on the WAN: 0 bytes
+S7 hybrid rep01
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 1281 received, 1281 stored
+  ok   local decision, untouched by the network: median 0.44 ms, 100.0% decided
+  ok   no message beats the link: min 21.63 ms, theory 21.36 ms
+  ok   bandwidth respected: 194538 of 7500000 bytes
+  ok   no random loss: 0
+  ok   cloud receives nothing during the outage: 0
+  ok   backlog fully recovered: 528 of 528
+  ok   recovery time: 0.79 s, theory 0.78 s
+S7 hybrid rep02
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 1328 received, 1328 stored
+  ok   local decision, untouched by the network: median 0.60 ms, 100.0% decided
+  ok   no message beats the link: min 21.61 ms, theory 21.37 ms
+  ok   bandwidth respected: 209687 of 7500000 bytes
+  ok   no random loss: 0
+  ok   cloud receives nothing during the outage: 0
+  ok   backlog fully recovered: 597 of 597
+  ok   recovery time: 0.89 s, theory 0.88 s
+S7 hybrid rep03
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 1216 received, 1216 stored
+  ok   local decision, untouched by the network: median 0.71 ms, 100.0% decided
+  ok   no message beats the link: min 21.74 ms, theory 21.37 ms
+  ok   bandwidth respected: 181500 of 7500000 bytes
+  ok   no random loss: 0
+  ok   cloud receives nothing during the outage: 0
+  ok   backlog fully recovered: 496 of 496
+  ok   recovery time: 0.74 s, theory 0.73 s
+S7 hybrid rep04
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 1283 received, 1283 stored
+  ok   local decision, untouched by the network: median 0.48 ms, 100.0% decided
+  ok   no message beats the link: min 21.66 ms, theory 21.37 ms
+  ok   bandwidth respected: 193383 of 7500000 bytes
+  ok   no random loss: 0
+  ok   cloud receives nothing during the outage: 0
+  ok   backlog fully recovered: 535 of 535
+  ok   recovery time: 0.80 s, theory 0.79 s
+S7 hybrid rep05
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 1283 received, 1283 stored
+  ok   local decision, untouched by the network: median 0.46 ms, 100.0% decided
+  ok   no message beats the link: min 21.62 ms, theory 21.38 ms
+  ok   bandwidth respected: 199507 of 7500000 bytes
+  ok   no random loss: 0
+  ok   cloud receives nothing during the outage: 0
+  ok   backlog fully recovered: 551 of 551
+  ok   recovery time: 0.82 s, theory 0.81 s
+S7 hybrid rep06
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 1253 received, 1253 stored
+  ok   local decision, untouched by the network: median 0.74 ms, 100.0% decided
+  ok   no message beats the link: min 21.72 ms, theory 21.36 ms
+  ok   bandwidth respected: 187990 of 7500000 bytes
+  ok   no random loss: 0
+  ok   cloud receives nothing during the outage: 0
+  ok   backlog fully recovered: 539 of 539
+  ok   recovery time: 0.80 s, theory 0.79 s
+S7 hybrid rep07
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 1206 received, 1206 stored
+  ok   local decision, untouched by the network: median 0.32 ms, 100.0% decided
+  ok   no message beats the link: min 21.64 ms, theory 21.36 ms
+  ok   bandwidth respected: 186102 of 7500000 bytes
+  ok   no random loss: 0
+  ok   cloud receives nothing during the outage: 0
+  ok   backlog fully recovered: 503 of 503
+  ok   recovery time: 0.76 s, theory 0.74 s
+S7 hybrid rep08
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 1216 received, 1216 stored
+  ok   local decision, untouched by the network: median 0.48 ms, 100.0% decided
+  ok   no message beats the link: min 21.73 ms, theory 21.37 ms
+  ok   bandwidth respected: 183745 of 7500000 bytes
+  ok   no random loss: 0
+  ok   cloud receives nothing during the outage: 0
+  ok   backlog fully recovered: 512 of 512
+  ok   recovery time: 0.77 s, theory 0.75 s
+S7 hybrid rep09
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 1259 received, 1259 stored
+  ok   local decision, untouched by the network: median 0.57 ms, 100.0% decided
+  ok   no message beats the link: min 21.61 ms, theory 21.37 ms
+  ok   bandwidth respected: 194282 of 7500000 bytes
+  ok   no random loss: 0
+  ok   cloud receives nothing during the outage: 0
+  ok   backlog fully recovered: 498 of 498
+  ok   recovery time: 0.74 s, theory 0.73 s
+S7 hybrid rep10
+  ok   run self-checks: none
+  ok   messages generated: 6000
+  ok   decisions equal ground truth: 0 wrong
+  ok   database holds every received message: 1291 received, 1291 stored
+  ok   local decision, untouched by the network: median 0.74 ms, 100.0% decided
+  ok   no message beats the link: min 21.82 ms, theory 21.36 ms
+  ok   bandwidth respected: 193999 of 7500000 bytes
+  ok   no random loss: 0
+  ok   cloud receives nothing during the outage: 0
+  ok   backlog fully recovered: 530 of 530
+  ok   recovery time: 0.79 s, theory 0.78 s
+S1 rep01, across architectures
+  ok   same workload in all architectures: cloud, edge, hybrid
+  ok   cloud-only and hybrid lose the same messages: 0 of 141 differ
+S1 rep02, across architectures
+  ok   same workload in all architectures: cloud, edge, hybrid
+  ok   cloud-only and hybrid lose the same messages: 0 of 134 differ
+S1 rep03, across architectures
+  ok   same workload in all architectures: cloud, edge, hybrid
+  ok   cloud-only and hybrid lose the same messages: 0 of 110 differ
+S1 rep04, across architectures
+  ok   same workload in all architectures: cloud, edge, hybrid
+  ok   cloud-only and hybrid lose the same messages: 0 of 112 differ
+S1 rep05, across architectures
+  ok   same workload in all architectures: cloud, edge, hybrid
+  ok   cloud-only and hybrid lose the same messages: 0 of 121 differ
+S1 rep06, across architectures
+  ok   same workload in all architectures: cloud, edge, hybrid
+  ok   cloud-only and hybrid lose the same messages: 0 of 119 differ
+S1 rep07, across architectures
+  ok   same workload in all architectures: cloud, edge, hybrid
+  ok   cloud-only and hybrid lose the same messages: 0 of 133 differ
+S1 rep08, across architectures
+  ok   same workload in all architectures: cloud, edge, hybrid
+  ok   cloud-only and hybrid lose the same messages: 0 of 108 differ
+S1 rep09, across architectures
+  ok   same workload in all architectures: cloud, edge, hybrid
+  ok   cloud-only and hybrid lose the same messages: 0 of 132 differ
+S1 rep10, across architectures
+  ok   same workload in all architectures: cloud, edge, hybrid
+  ok   cloud-only and hybrid lose the same messages: 0 of 144 differ
+S2 rep01, across architectures
+  ok   same workload in all architectures: cloud, edge, hybrid
+  ok   cloud-only and hybrid lose the same messages: 0 of 661 differ
+S2 rep02, across architectures
+  ok   same workload in all architectures: cloud, edge, hybrid
+  ok   cloud-only and hybrid lose the same messages: 0 of 700 differ
+S2 rep03, across architectures
+  ok   same workload in all architectures: cloud, edge, hybrid
+  ok   cloud-only and hybrid lose the same messages: 0 of 655 differ
+S2 rep04, across architectures
+  ok   same workload in all architectures: cloud, edge, hybrid
+  ok   cloud-only and hybrid lose the same messages: 0 of 669 differ
+S2 rep05, across architectures
+  ok   same workload in all architectures: cloud, edge, hybrid
+  ok   cloud-only and hybrid lose the same messages: 0 of 623 differ
+S2 rep06, across architectures
+  ok   same workload in all architectures: cloud, edge, hybrid
+  ok   cloud-only and hybrid lose the same messages: 0 of 624 differ
+S2 rep07, across architectures
+  ok   same workload in all architectures: cloud, edge, hybrid
+  ok   cloud-only and hybrid lose the same messages: 0 of 591 differ
+S2 rep08, across architectures
+  ok   same workload in all architectures: cloud, edge, hybrid
+  ok   cloud-only and hybrid lose the same messages: 0 of 601 differ
+S2 rep09, across architectures
+  ok   same workload in all architectures: cloud, edge, hybrid
+  ok   cloud-only and hybrid lose the same messages: 0 of 615 differ
+S2 rep10, across architectures
+  ok   same workload in all architectures: cloud, edge, hybrid
+  ok   cloud-only and hybrid lose the same messages: 0 of 639 differ
+S3 rep01, across architectures
+  ok   same workload in all architectures: cloud, edge, hybrid
+  ok   cloud-only and hybrid lose the same messages: 0 of 1281 differ
+S3 rep02, across architectures
+  ok   same workload in all architectures: cloud, edge, hybrid
+  ok   cloud-only and hybrid lose the same messages: 0 of 1328 differ
+S3 rep03, across architectures
+  ok   same workload in all architectures: cloud, edge, hybrid
+  ok   cloud-only and hybrid lose the same messages: 0 of 1216 differ
+S3 rep04, across architectures
+  ok   same workload in all architectures: cloud, edge, hybrid
+  ok   cloud-only and hybrid lose the same messages: 0 of 1283 differ
+S3 rep05, across architectures
+  ok   same workload in all architectures: cloud, edge, hybrid
+  ok   cloud-only and hybrid lose the same messages: 0 of 1283 differ
+S3 rep06, across architectures
+  ok   same workload in all architectures: cloud, edge, hybrid
+  ok   cloud-only and hybrid lose the same messages: 0 of 1253 differ
+S3 rep07, across architectures
+  ok   same workload in all architectures: cloud, edge, hybrid
+  ok   cloud-only and hybrid lose the same messages: 0 of 1206 differ
+S3 rep08, across architectures
+  ok   same workload in all architectures: cloud, edge, hybrid
+  ok   cloud-only and hybrid lose the same messages: 0 of 1216 differ
+S3 rep09, across architectures
+  ok   same workload in all architectures: cloud, edge, hybrid
+  ok   cloud-only and hybrid lose the same messages: 0 of 1259 differ
+S3 rep10, across architectures
+  ok   same workload in all architectures: cloud, edge, hybrid
+  ok   cloud-only and hybrid lose the same messages: 0 of 1291 differ
+S4 rep01, across architectures
+  ok   same workload in all architectures: cloud, edge, hybrid
+  ok   cloud-only and hybrid lose the same messages: 0 of 1281 differ
+S4 rep02, across architectures
+  ok   same workload in all architectures: cloud, edge, hybrid
+  ok   cloud-only and hybrid lose the same messages: 0 of 1328 differ
+S4 rep03, across architectures
+  ok   same workload in all architectures: cloud, edge, hybrid
+  ok   cloud-only and hybrid lose the same messages: 0 of 1216 differ
+S4 rep04, across architectures
+  ok   same workload in all architectures: cloud, edge, hybrid
+  ok   cloud-only and hybrid lose the same messages: 0 of 1283 differ
+S4 rep05, across architectures
+  ok   same workload in all architectures: cloud, edge, hybrid
+  ok   cloud-only and hybrid lose the same messages: 0 of 1283 differ
+S4 rep06, across architectures
+  ok   same workload in all architectures: cloud, edge, hybrid
+  ok   cloud-only and hybrid lose the same messages: 0 of 1253 differ
+S4 rep07, across architectures
+  ok   same workload in all architectures: cloud, edge, hybrid
+  ok   cloud-only and hybrid lose the same messages: 0 of 1206 differ
+S4 rep08, across architectures
+  ok   same workload in all architectures: cloud, edge, hybrid
+  ok   cloud-only and hybrid lose the same messages: 0 of 1216 differ
+S4 rep09, across architectures
+  ok   same workload in all architectures: cloud, edge, hybrid
+  ok   cloud-only and hybrid lose the same messages: 0 of 1259 differ
+S4 rep10, across architectures
+  ok   same workload in all architectures: cloud, edge, hybrid
+  ok   cloud-only and hybrid lose the same messages: 0 of 1291 differ
+S5 rep01, across architectures
+  ok   same workload in all architectures: cloud, edge, hybrid
+  ok   cloud-only and hybrid lose the same messages: 0 of 1281 differ
+S5 rep02, across architectures
+  ok   same workload in all architectures: cloud, edge, hybrid
+  ok   cloud-only and hybrid lose the same messages: 0 of 1328 differ
+S5 rep03, across architectures
+  ok   same workload in all architectures: cloud, edge, hybrid
+  ok   cloud-only and hybrid lose the same messages: 0 of 1216 differ
+S5 rep04, across architectures
+  ok   same workload in all architectures: cloud, edge, hybrid
+  ok   cloud-only and hybrid lose the same messages: 0 of 1283 differ
+S5 rep05, across architectures
+  ok   same workload in all architectures: cloud, edge, hybrid
+  ok   cloud-only and hybrid lose the same messages: 0 of 1283 differ
+S5 rep06, across architectures
+  ok   same workload in all architectures: cloud, edge, hybrid
+  ok   cloud-only and hybrid lose the same messages: 0 of 1253 differ
+S5 rep07, across architectures
+  ok   same workload in all architectures: cloud, edge, hybrid
+  ok   cloud-only and hybrid lose the same messages: 0 of 1206 differ
+S5 rep08, across architectures
+  ok   same workload in all architectures: cloud, edge, hybrid
+  ok   cloud-only and hybrid lose the same messages: 0 of 1216 differ
+S5 rep09, across architectures
+  ok   same workload in all architectures: cloud, edge, hybrid
+  ok   cloud-only and hybrid lose the same messages: 0 of 1259 differ
+S5 rep10, across architectures
+  ok   same workload in all architectures: cloud, edge, hybrid
+  ok   cloud-only and hybrid lose the same messages: 0 of 1291 differ
+S6 rep01, across architectures
+  ok   same workload in all architectures: cloud, edge, hybrid
+  ok   cloud-only and hybrid lose the same messages: 0 of 656 differ
+S6 rep02, across architectures
+  ok   same workload in all architectures: cloud, edge, hybrid
+  ok   cloud-only and hybrid lose the same messages: 0 of 700 differ
+S6 rep03, across architectures
+  ok   same workload in all architectures: cloud, edge, hybrid
+  ok   cloud-only and hybrid lose the same messages: 0 of 685 differ
+S6 rep04, across architectures
+  ok   same workload in all architectures: cloud, edge, hybrid
+  ok   cloud-only and hybrid lose the same messages: 0 of 694 differ
+S6 rep05, across architectures
+  ok   same workload in all architectures: cloud, edge, hybrid
+  ok   cloud-only and hybrid lose the same messages: 0 of 647 differ
+S6 rep06, across architectures
+  ok   same workload in all architectures: cloud, edge, hybrid
+  ok   cloud-only and hybrid lose the same messages: 0 of 657 differ
+S6 rep07, across architectures
+  ok   same workload in all architectures: cloud, edge, hybrid
+  ok   cloud-only and hybrid lose the same messages: 0 of 636 differ
+S6 rep08, across architectures
+  ok   same workload in all architectures: cloud, edge, hybrid
+  ok   cloud-only and hybrid lose the same messages: 0 of 637 differ
+S6 rep09, across architectures
+  ok   same workload in all architectures: cloud, edge, hybrid
+  ok   cloud-only and hybrid lose the same messages: 0 of 695 differ
+S6 rep10, across architectures
+  ok   same workload in all architectures: cloud, edge, hybrid
+  ok   cloud-only and hybrid lose the same messages: 0 of 696 differ
+S7 rep01, across architectures
+  ok   same workload in all architectures: cloud, edge, hybrid
+  ok   cloud-only and hybrid lose the same messages: 0 of 1281 differ
+S7 rep02, across architectures
+  ok   same workload in all architectures: cloud, edge, hybrid
+  ok   cloud-only and hybrid lose the same messages: 0 of 1328 differ
+S7 rep03, across architectures
+  ok   same workload in all architectures: cloud, edge, hybrid
+  ok   cloud-only and hybrid lose the same messages: 0 of 1216 differ
+S7 rep04, across architectures
+  ok   same workload in all architectures: cloud, edge, hybrid
+  ok   cloud-only and hybrid lose the same messages: 0 of 1283 differ
+S7 rep05, across architectures
+  ok   same workload in all architectures: cloud, edge, hybrid
+  ok   cloud-only and hybrid lose the same messages: 0 of 1283 differ
+S7 rep06, across architectures
+  ok   same workload in all architectures: cloud, edge, hybrid
+  ok   cloud-only and hybrid lose the same messages: 0 of 1253 differ
+S7 rep07, across architectures
+  ok   same workload in all architectures: cloud, edge, hybrid
+  ok   cloud-only and hybrid lose the same messages: 0 of 1206 differ
+S7 rep08, across architectures
+  ok   same workload in all architectures: cloud, edge, hybrid
+  ok   cloud-only and hybrid lose the same messages: 0 of 1216 differ
+S7 rep09, across architectures
+  ok   same workload in all architectures: cloud, edge, hybrid
+  ok   cloud-only and hybrid lose the same messages: 0 of 1259 differ
+S7 rep10, across architectures
+  ok   same workload in all architectures: cloud, edge, hybrid
+  ok   cloud-only and hybrid lose the same messages: 0 of 1291 differ
+210 runs checked, 0 failure(s)

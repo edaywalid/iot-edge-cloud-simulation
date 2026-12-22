@@ -1,0 +1,55 @@
+{
+  "timing": {
+    "warmup_s": 10,
+    "duration_s": 60,
+    "grace_s": 5
+  },
+  "mqtt": {
+    "qos": 1,
+    "edge_port": 18830,
+    "cloud_port": 18831
+  },
+  "rule": {
+    "temperature_max": 35.0,
+    "humidity_max": 85.0
+  },
+  "validation": {
+    "temperature": [
+      -40,
+      85
+    ],
+    "humidity": [
+      0,
+      100
+    ],
+    "light": [
+      0,
+      100000
+    ]
+  },
+  "filter": {
+    "temperature_deadband": 0.5,
+    "humidity_deadband": 2.0,
+    "heartbeat_s": 10
+  },
+  "gateway": {
+    "buffer_during_outage": true,
+    "buffer_limit": 10000
+  },
+  "network": {
+    "max_attempts": 1,
+    "retry_timeout_s": 0.5
+  },
+  "scenario_id": "S2",
+  "scenario": {
+    "name": "Medium scale",
+    "devices": 50,
+    "delay_ms": 20,
+    "loss": 0.0,
+    "bandwidth_bps": 1000000
+  },
+  "arch": "hybrid",
+  "rep": 3,
+  "seed": 1003,
+  "workload": "/Users/user/study/s9/iot/project/workloads/50dev_seed1003_10+60s.csv"
+}

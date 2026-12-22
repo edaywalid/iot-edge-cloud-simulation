@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Greenhouse: Cloud, Edge, Hybrid</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.min.js"}}</script>
+</head>
+<body>
+<canvas id="scene"></canvas>
+<header>
+  <nav id="scenarios" aria-label="Scenario"></nav>
+  <p id="caption" role="status">Loading</p>
+</header>
+<section id="tags" aria-label="Architectures"></section>
+<section id="tour" aria-label="Guided story" hidden>
+  <div id="tour-body" aria-live="polite">
+    <small id="tour-count"></small>
+    <h1 id="tour-title">Loading</h1>
+    <p id="tour-text"></p>
+    <div id="tour-extra"></div>
+  </div>
+  <div id="tour-buttons">
+    <button id="tour-skip">Skip</button>
+    <button id="tour-back">Back</button>
+    <button id="tour-next">Next</button>
+  </div>
+</section>
+<aside id="inspector" aria-label="Hardware" hidden>
+  <button id="close" aria-label="Close">×</button>
+  <canvas id="part"></canvas>
+  <h2 id="part-name"></h2>
+  <p id="part-role"></p>
+  <dl id="part-data"></dl>
+  <pre id="part-json"></pre>
+</aside>
+<section id="results" aria-label="Results of this run" hidden>
+  <button id="results-close" aria-label="Close">×</button>
+  <table></table>
+</section>
+<footer>
+  <div id="legend">
+    <span><i style="background:#ff4b3e"></i>zone in trouble, nobody knows</span>
+    <span><i style="background:#39c6f4"></i>alarm raised, vents open</span>
+    <span><i style="background:#ffc45c"></i>message (red: alarm, grey: lost)</span>
+    <span><i class="crate"></i>10 stuck messages</span>
+  </div>
+  <div id="controls">
+    <button id="play">Pause</button>
+    <div id="timeline">
+      <input id="time" type="range" min="0" step="0.01" aria-label="Time">
+      <div id="lanes"><div id="outage"><span>internet cut</span></div><div id="head"></div></div>
+    </div>
+    <output id="clock"></output>
+    <select id="speed" aria-label="Speed"><option value="0.5">0.5x</option><option value="1" selected>1x</option><option value="2">2x</option><option value="5">5x</option></select>
+    <button id="show-results">Results</button>
+    <button id="start-tour">Story</button>
+    <button id="overview">Overview</button>
+  </div>
+  <p id="note">Replay of measured runs; dots are slowed down to be visible, plants and vents are illustration. Red bars: times when a problem went unnoticed. Click a sensor, gateway or server to look inside.</p>
+</footer>
+<script type="module" src="main.js"></script>
+</body>
+</html>

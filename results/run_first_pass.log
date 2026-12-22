@@ -1,0 +1,225 @@
+210 runs to do, about 276 min
+[1/210] S1 cloud  rep01 latency     25.7 ms | delivered 100.00% |  10.00 msg/s | WAN    97.2 kB
+[2/210] S1 edge   rep01 latency      0.6 ms | delivered 100.00% |  10.00 msg/s | WAN     0.0 kB
+[3/210] S1 hybrid rep01 latency      0.7 ms | delivered 100.00% |  10.00 msg/s | WAN    19.7 kB
+[4/210] S2 cloud  rep01 latency     24.0 ms | delivered 100.00% |  50.00 msg/s | WAN   485.9 kB
+[5/210] S2 edge   rep01 latency      0.4 ms | delivered 100.00% |  50.00 msg/s | WAN     0.0 kB
+[6/210] S2 hybrid rep01 latency      0.6 ms | delivered 100.00% |  50.00 msg/s | WAN    98.5 kB
+[7/210] S3 cloud  rep01 latency     25.4 ms | delivered 100.00% | 100.00 msg/s | WAN   972.0 kB
+[8/210] S3 edge   rep01 latency      0.7 ms | delivered 100.00% | 100.00 msg/s | WAN     0.0 kB
+[9/210] S3 hybrid rep01 latency      0.8 ms | delivered 100.00% | 100.00 msg/s | WAN   194.5 kB
+[10/210] S4 cloud  rep01 latency    204.1 ms | delivered 100.00% | 100.00 msg/s | WAN   971.9 kB
+[11/210] S4 edge   rep01 latency      1.1 ms | delivered 100.00% | 100.00 msg/s | WAN     0.0 kB
+[12/210] S4 hybrid rep01 latency      0.6 ms | delivered 100.00% | 100.00 msg/s | WAN   194.5 kB
+[13/210] S5 cloud  rep01 latency     26.2 ms | delivered  95.23% |  95.23 msg/s | WAN   972.0 kB
+[14/210] S5 edge   rep01 latency      0.8 ms | delivered 100.00% | 100.00 msg/s | WAN     0.0 kB
+[15/210] S5 hybrid rep01 latency      1.9 ms | delivered 100.00% | 100.00 msg/s | WAN   194.5 kB
+[16/210] S6 cloud  rep01 latency  24170.9 ms | delivered  45.00% |  49.40 msg/s | WAN   480.0 kB | PROBLEM: devices sent late; network simulator late
+[17/210] S6 edge   rep01 latency      2.4 ms | delivered 100.00% | 100.02 msg/s | WAN     0.0 kB | PROBLEM: devices sent late
+[18/210] S6 hybrid rep01 latency      0.5 ms | delivered 100.00% | 100.00 msg/s | WAN   194.5 kB
+[19/210] S7 cloud  rep01 latency   8647.9 ms | delivered 100.00% | 100.00 msg/s | WAN   971.9 kB
+[20/210] S7 edge   rep01 latency      0.8 ms | delivered 100.00% | 100.00 msg/s | WAN     0.0 kB
+[21/210] S7 hybrid rep01 latency      0.9 ms | delivered 100.00% | 100.00 msg/s | WAN   194.5 kB
+[22/210] S1 cloud  rep02 latency     24.5 ms | delivered 100.00% |  10.00 msg/s | WAN    97.2 kB
+[23/210] S1 edge   rep02 latency      0.5 ms | delivered 100.00% |  10.00 msg/s | WAN     0.0 kB
+[24/210] S1 hybrid rep02 latency      0.5 ms | delivered 100.00% |  10.00 msg/s | WAN    21.4 kB
+[25/210] S2 cloud  rep02 latency     24.9 ms | delivered 100.00% |  50.00 msg/s | WAN   486.0 kB
+[26/210] S2 edge   rep02 latency      0.8 ms | delivered 100.00% |  50.00 msg/s | WAN     0.0 kB
+[27/210] S2 hybrid rep02 latency      0.6 ms | delivered 100.00% |  50.00 msg/s | WAN   110.2 kB | PROBLEM: network simulator late
+[28/210] S3 cloud  rep02 latency     24.1 ms | delivered 100.00% | 100.00 msg/s | WAN   971.9 kB
+[29/210] S3 edge   rep02 latency      0.6 ms | delivered 100.00% | 100.00 msg/s | WAN     0.0 kB
+[30/210] S3 hybrid rep02 latency      0.6 ms | delivered 100.00% | 100.00 msg/s | WAN   209.7 kB
+[31/210] S4 cloud  rep02 latency    204.1 ms | delivered 100.00% | 100.00 msg/s | WAN   972.0 kB
+[32/210] S4 edge   rep02 latency      0.7 ms | delivered 100.00% | 100.00 msg/s | WAN     0.0 kB
+[33/210] S4 hybrid rep02 latency      0.5 ms | delivered 100.00% | 100.00 msg/s | WAN   209.7 kB
+[34/210] S5 cloud  rep02 latency     23.8 ms | delivered  95.10% |  95.10 msg/s | WAN   971.9 kB
+[35/210] S5 edge   rep02 latency      0.5 ms | delivered 100.00% | 100.00 msg/s | WAN     0.0 kB
+[36/210] S5 hybrid rep02 latency      0.5 ms | delivered 100.00% | 100.00 msg/s | WAN   209.7 kB
+[37/210] S6 cloud  rep02 latency  24148.0 ms | delivered  45.03% |  49.38 msg/s | WAN   480.0 kB
+[38/210] S6 edge   rep02 latency      0.5 ms | delivered 100.00% | 100.00 msg/s | WAN     0.0 kB
+[39/210] S6 hybrid rep02 latency      0.7 ms | delivered 100.00% | 100.00 msg/s | WAN   209.7 kB
+[40/210] S7 cloud  rep02 latency   8648.5 ms | delivered 100.00% | 100.00 msg/s | WAN   971.9 kB
+[41/210] S7 edge   rep02 latency      0.9 ms | delivered 100.00% | 100.00 msg/s | WAN     0.0 kB
+[42/210] S7 hybrid rep02 latency      0.8 ms | delivered 100.00% | 100.00 msg/s | WAN   209.7 kB
+[43/210] S1 cloud  rep03 latency     27.9 ms | delivered 100.00% |   9.98 msg/s | WAN    97.2 kB
+[44/210] S1 edge   rep03 latency      1.3 ms | delivered 100.00% |  10.00 msg/s | WAN     0.0 kB
+[45/210] S1 hybrid rep03 latency      1.4 ms | delivered 100.00% |  10.00 msg/s | WAN    17.5 kB
+[46/210] S2 cloud  rep03 latency     26.3 ms | delivered 100.00% |  49.98 msg/s | WAN   485.9 kB
+[47/210] S2 edge   rep03 latency      1.1 ms | delivered 100.00% |  50.00 msg/s | WAN     0.0 kB
+[48/210] S2 hybrid rep03 latency      1.3 ms | delivered 100.00% |  50.00 msg/s | WAN   100.7 kB
+[49/210] S3 cloud  rep03 latency     25.6 ms | delivered 100.00% | 100.00 msg/s | WAN   971.8 kB
+[50/210] S3 edge   rep03 latency      1.1 ms | delivered 100.00% | 100.00 msg/s | WAN     0.0 kB
+[51/210] S3 hybrid rep03 latency      1.1 ms | delivered 100.00% | 100.00 msg/s | WAN   181.5 kB
+[52/210] S4 cloud  rep03 latency    205.6 ms | delivered 100.00% | 100.00 msg/s | WAN   972.0 kB
+[53/210] S4 edge   rep03 latency      0.9 ms | delivered 100.00% | 100.00 msg/s | WAN     0.0 kB
+[54/210] S4 hybrid rep03 latency      0.9 ms | delivered 100.00% | 100.00 msg/s | WAN   181.5 kB
+[55/210] S5 cloud  rep03 latency     26.0 ms | delivered  95.22% |  95.23 msg/s | WAN   971.9 kB
+[56/210] S5 edge   rep03 latency      1.1 ms | delivered 100.00% | 100.00 msg/s | WAN     0.0 kB
+[57/210] S5 hybrid rep03 latency      1.0 ms | delivered 100.00% | 100.00 msg/s | WAN   181.5 kB
+[58/210] S6 cloud  rep03 latency  24134.6 ms | delivered  45.02% |  49.38 msg/s | WAN   479.9 kB
+[59/210] S6 edge   rep03 latency      0.8 ms | delivered 100.00% | 100.00 msg/s | WAN     0.0 kB
+[60/210] S6 hybrid rep03 latency      1.0 ms | delivered 100.00% | 100.00 msg/s | WAN   181.4 kB
+[61/210] S7 cloud  rep03 latency   8638.5 ms | delivered 100.00% |  99.98 msg/s | WAN   971.9 kB
+[62/210] S7 edge   rep03 latency      1.0 ms | delivered 100.00% | 100.00 msg/s | WAN     0.0 kB
+[63/210] S7 hybrid rep03 latency      1.0 ms | delivered 100.00% | 100.00 msg/s | WAN   181.5 kB
+[64/210] S1 cloud  rep04 latency     27.4 ms | delivered 100.00% |  10.00 msg/s | WAN    97.2 kB
+[65/210] S1 edge   rep04 latency      1.0 ms | delivered 100.00% |  10.00 msg/s | WAN     0.0 kB
+[66/210] S1 hybrid rep04 latency      1.2 ms | delivered 100.00% |  10.00 msg/s | WAN    15.6 kB | PROBLEM: devices sent late
+[67/210] S2 cloud  rep04 latency     25.9 ms | delivered 100.00% |  50.00 msg/s | WAN   486.1 kB
+[68/210] S2 edge   rep04 latency      0.9 ms | delivered 100.00% |  50.00 msg/s | WAN     0.0 kB
+[69/210] S2 hybrid rep04 latency      1.0 ms | delivered 100.00% |  50.00 msg/s | WAN    97.6 kB | PROBLEM: network simulator late
+[70/210] S3 cloud  rep04 latency     25.4 ms | delivered 100.00% | 100.00 msg/s | WAN   971.9 kB
+[71/210] S3 edge   rep04 latency      1.1 ms | delivered 100.00% | 100.00 msg/s | WAN     0.0 kB
+[72/210] S3 hybrid rep04 latency      1.1 ms | delivered 100.00% | 100.00 msg/s | WAN   193.4 kB
+[73/210] S4 cloud  rep04 latency    205.4 ms | delivered 100.00% | 100.00 msg/s | WAN   972.0 kB
+[74/210] S4 edge   rep04 latency      1.1 ms | delivered 100.00% | 100.00 msg/s | WAN     0.0 kB
+[75/210] S4 hybrid rep04 latency      1.1 ms | delivered 100.00% | 100.00 msg/s | WAN   193.4 kB
+[76/210] S5 cloud  rep04 latency     25.9 ms | delivered  95.05% |  95.03 msg/s | WAN   972.1 kB
+[77/210] S5 edge   rep04 latency      1.0 ms | delivered 100.00% | 100.00 msg/s | WAN     0.0 kB
+[78/210] S5 hybrid rep04 latency      1.0 ms | delivered 100.00% | 100.00 msg/s | WAN   193.4 kB
+[79/210] S6 cloud  rep04 latency  24140.5 ms | delivered  45.03% |  49.38 msg/s | WAN   479.9 kB
+[80/210] S6 edge   rep04 latency      0.8 ms | delivered 100.00% | 100.00 msg/s | WAN     0.0 kB
+[81/210] S6 hybrid rep04 latency      0.4 ms | delivered 100.00% | 100.00 msg/s | WAN   193.4 kB
+[82/210] S7 cloud  rep04 latency   8643.7 ms | delivered 100.00% | 100.00 msg/s | WAN   971.9 kB
+[83/210] S7 edge   rep04 latency      0.5 ms | delivered 100.00% | 100.00 msg/s | WAN     0.0 kB
+[84/210] S7 hybrid rep04 latency      0.9 ms | delivered 100.00% | 100.00 msg/s | WAN   193.4 kB
+[85/210] S1 cloud  rep05 Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/user/study/s9/iot/project/iotsim/edge.py", line 106, in <module>
+    main()
+  File "/Users/user/study/s9/iot/project/iotsim/edge.py", line 94, in main
+    disconnect(receiver)
+  File "/Users/user/study/s9/iot/project/iotsim/common.py", line 66, in disconnect
+    client.loop_stop()
+  File "/Users/user/study/s9/iot/project/.venv/lib/python3.12/site-packages/paho/mqtt/client.py", line 2364, in loop_stop
+    self._thread.join()
+    ^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'join'
+FAILED: edge failed
+[86/210] S1 edge   rep05 latency      0.7 ms | delivered 100.00% |  10.00 msg/s | WAN     0.0 kB
+[87/210] S1 hybrid rep05 latency      0.4 ms | delivered 100.00% |  10.00 msg/s | WAN    18.3 kB
+[88/210] S2 cloud  rep05 latency     25.2 ms | delivered 100.00% |  50.00 msg/s | WAN   486.0 kB
+[89/210] S2 edge   rep05 latency      0.6 ms | delivered 100.00% |  50.00 msg/s | WAN     0.0 kB
+[90/210] S2 hybrid rep05 latency      0.8 ms | delivered 100.00% |  49.98 msg/s | WAN    95.1 kB
+[91/210] S3 cloud  rep05 latency     24.7 ms | delivered 100.00% | 100.00 msg/s | WAN   972.0 kB
+[92/210] S3 edge   rep05 latency      1.0 ms | delivered 100.00% |  99.98 msg/s | WAN     0.0 kB
+[93/210] S3 hybrid rep05 latency      0.8 ms | delivered 100.00% | 100.00 msg/s | WAN   199.5 kB
+[94/210] S4 cloud  rep05 latency    204.2 ms | delivered 100.00% |  99.98 msg/s | WAN   971.8 kB
+[95/210] S4 edge   rep05 latency      0.4 ms | delivered 100.00% |  99.98 msg/s | WAN     0.0 kB
+[96/210] S4 hybrid rep05 latency      0.6 ms | delivered 100.00% | 100.00 msg/s | WAN   199.5 kB
+[97/210] S5 cloud  rep05 latency     24.3 ms | delivered  95.15% |  95.17 msg/s | WAN   972.0 kB
+[98/210] S5 edge   rep05 latency      0.4 ms | delivered 100.00% |  99.98 msg/s | WAN     0.0 kB
+[99/210] S5 hybrid rep05 latency      0.4 ms | delivered 100.00% |  99.98 msg/s | WAN   199.5 kB
+[100/210] S6 cloud  rep05 latency  24114.1 ms | delivered  45.02% |  49.37 msg/s | WAN   480.0 kB
+[101/210] S6 edge   rep05 latency      0.6 ms | delivered 100.00% | 100.00 msg/s | WAN     0.0 kB
+[102/210] S6 hybrid rep05 latency      0.6 ms | delivered 100.00% | 100.00 msg/s | WAN   199.5 kB
+[103/210] S7 cloud  rep05 latency   8619.6 ms | delivered 100.00% | 100.00 msg/s | WAN   972.1 kB
+[104/210] S7 edge   rep05 latency      0.8 ms | delivered 100.00% | 100.02 msg/s | WAN     0.0 kB
+[105/210] S7 hybrid rep05 latency      0.8 ms | delivered 100.00% |  99.98 msg/s | WAN   199.5 kB
+[106/210] S1 cloud  rep06 latency     26.4 ms | delivered 100.00% |  10.00 msg/s | WAN    97.2 kB
+[107/210] S1 edge   rep06 latency      1.8 ms | delivered 100.00% |  10.00 msg/s | WAN     0.0 kB | PROBLEM: devices sent late
+[108/210] S1 hybrid rep06 latency      0.4 ms | delivered 100.00% |  10.00 msg/s | WAN    16.5 kB
+[109/210] S2 cloud  rep06 latency     25.0 ms | delivered 100.00% |  49.97 msg/s | WAN   486.0 kB
+[110/210] S2 edge   rep06 latency      1.2 ms | delivered 100.00% |  50.00 msg/s | WAN     0.0 kB
+[111/210] S2 hybrid rep06 latency      0.9 ms | delivered 100.00% |  50.00 msg/s | WAN    94.5 kB
+[112/210] S3 cloud  rep06 latency     24.1 ms | delivered 100.00% | 100.00 msg/s | WAN   972.0 kB
+[113/210] S3 edge   rep06 latency      0.8 ms | delivered 100.00% | 100.00 msg/s | WAN     0.0 kB
+[114/210] S3 hybrid rep06 latency      0.7 ms | delivered 100.00% | 100.00 msg/s | WAN   188.0 kB
+[115/210] S4 cloud  rep06 latency    205.4 ms | delivered 100.00% | 100.00 msg/s | WAN   971.9 kB
+[116/210] S4 edge   rep06 latency      1.0 ms | delivered 100.00% | 100.00 msg/s | WAN     0.0 kB
+[117/210] S4 hybrid rep06 latency      1.0 ms | delivered 100.00% | 100.00 msg/s | WAN   188.0 kB
+[118/210] S5 cloud  rep06 latency     24.8 ms | delivered  95.40% |  95.33 msg/s | WAN   972.0 kB
+[119/210] S5 edge   rep06 latency      0.9 ms | delivered 100.00% | 100.00 msg/s | WAN     0.0 kB
+[120/210] S5 hybrid rep06 latency      0.9 ms | delivered 100.00% | 100.00 msg/s | WAN   188.0 kB
+[121/210] S6 cloud  rep06 latency  24127.4 ms | delivered  45.03% |  49.38 msg/s | WAN   480.0 kB
+[122/210] S6 edge   rep06 latency      0.9 ms | delivered 100.00% | 100.00 msg/s | WAN     0.0 kB
+[123/210] S6 hybrid rep06 latency      0.8 ms | delivered 100.00% | 100.00 msg/s | WAN   188.0 kB
+[124/210] S7 cloud  rep06 latency   8652.3 ms | delivered 100.00% | 100.00 msg/s | WAN   972.0 kB
+[125/210] S7 edge   rep06 latency      1.0 ms | delivered 100.00% | 100.00 msg/s | WAN     0.0 kB
+[126/210] S7 hybrid rep06 latency      1.1 ms | delivered 100.00% | 100.00 msg/s | WAN   188.0 kB
+[127/210] S1 cloud  rep07 latency     27.8 ms | delivered 100.00% |  10.00 msg/s | WAN    97.2 kB | PROBLEM: devices sent late; network simulator late
+[128/210] S1 edge   rep07 latency      1.2 ms | delivered 100.00% |  10.00 msg/s | WAN     0.0 kB
+[129/210] S1 hybrid rep07 latency      1.1 ms | delivered 100.00% |  10.00 msg/s | WAN    21.4 kB
+[130/210] S2 cloud  rep07 latency     26.3 ms | delivered 100.00% |  50.00 msg/s | WAN   486.0 kB
+[131/210] S2 edge   rep07 latency      0.9 ms | delivered 100.00% |  50.00 msg/s | WAN     0.0 kB
+[132/210] S2 hybrid rep07 latency      0.8 ms | delivered 100.00% |  50.00 msg/s | WAN    90.5 kB
+[133/210] S3 cloud  rep07 latency     23.0 ms | delivered 100.00% | 100.00 msg/s | WAN   971.9 kB
+[134/210] S3 edge   rep07 latency      0.4 ms | delivered 100.00% | 100.00 msg/s | WAN     0.0 kB
+[135/210] S3 hybrid rep07 latency      0.7 ms | delivered 100.00% | 100.00 msg/s | WAN   186.1 kB
+[136/210] S4 cloud  rep07 latency    204.7 ms | delivered 100.00% | 100.00 msg/s | WAN   971.9 kB
+[137/210] S4 edge   rep07 latency      0.5 ms | delivered 100.00% | 100.00 msg/s | WAN     0.0 kB
+[138/210] S4 hybrid rep07 latency      0.5 ms | delivered 100.00% | 100.00 msg/s | WAN   186.1 kB
+[139/210] S5 cloud  rep07 latency     24.9 ms | delivered  95.22% |  95.22 msg/s | WAN   971.9 kB
+[140/210] S5 edge   rep07 latency      0.7 ms | delivered 100.00% | 100.00 msg/s | WAN     0.0 kB
+[141/210] S5 hybrid rep07 latency      0.7 ms | delivered 100.00% | 100.00 msg/s | WAN   186.1 kB
+[142/210] S6 cloud  rep07 latency  24107.9 ms | delivered  45.02% |  49.38 msg/s | WAN   480.0 kB
+[143/210] S6 edge   rep07 latency      0.6 ms | delivered 100.00% | 100.00 msg/s | WAN     0.0 kB
+[144/210] S6 hybrid rep07 latency      0.5 ms | delivered 100.00% | 100.00 msg/s | WAN   186.1 kB
+[145/210] S7 cloud  rep07 latency   8635.6 ms | delivered 100.00% | 100.00 msg/s | WAN   971.9 kB
+[146/210] S7 edge   rep07 latency      0.7 ms | delivered 100.00% | 100.00 msg/s | WAN     0.0 kB
+[147/210] S7 hybrid rep07 latency      0.5 ms | delivered 100.00% | 100.00 msg/s | WAN   186.1 kB
+[148/210] S1 cloud  rep08 latency     26.4 ms | delivered 100.00% |  10.00 msg/s | WAN    97.2 kB
+[149/210] S1 edge   rep08 latency      0.8 ms | delivered 100.00% |  10.00 msg/s | WAN     0.0 kB
+[150/210] S1 hybrid rep08 latency      1.0 ms | delivered 100.00% |  10.00 msg/s | WAN    16.5 kB
+[151/210] S2 cloud  rep08 latency     25.3 ms | delivered 100.00% |  50.02 msg/s | WAN   485.9 kB
+[152/210] S2 edge   rep08 latency      0.9 ms | delivered 100.00% |  50.00 msg/s | WAN     0.0 kB
+[153/210] S2 hybrid rep08 latency      0.5 ms | delivered 100.00% |  50.00 msg/s | WAN    91.2 kB
+[154/210] S3 cloud  rep08 latency     24.1 ms | delivered 100.00% | 100.00 msg/s | WAN   971.8 kB
+[155/210] S3 edge   rep08 latency      0.5 ms | delivered 100.00% | 100.00 msg/s | WAN     0.0 kB
+[156/210] S3 hybrid rep08 latency      0.9 ms | delivered 100.00% | 100.00 msg/s | WAN   183.8 kB
+[157/210] S4 cloud  rep08 latency    204.9 ms | delivered 100.00% | 100.02 msg/s | WAN   971.9 kB
+[158/210] S4 edge   rep08 latency      1.1 ms | delivered 100.00% | 100.00 msg/s | WAN     0.0 kB
+[159/210] S4 hybrid rep08 latency      0.5 ms | delivered 100.00% | 100.00 msg/s | WAN   183.7 kB
+[160/210] S5 cloud  rep08 latency     24.4 ms | delivered  94.88% |  94.88 msg/s | WAN   971.8 kB
+[161/210] S5 edge   rep08 latency      0.7 ms | delivered 100.00% | 100.00 msg/s | WAN     0.0 kB
+[162/210] S5 hybrid rep08 latency      0.6 ms | delivered 100.00% | 100.00 msg/s | WAN   183.7 kB
+[163/210] S6 cloud  rep08 latency  24143.7 ms | delivered  45.02% |  49.38 msg/s | WAN   480.1 kB
+[164/210] S6 edge   rep08 latency      0.6 ms | delivered 100.00% | 100.00 msg/s | WAN     0.0 kB
+[165/210] S6 hybrid rep08 latency      0.9 ms | delivered 100.00% | 100.00 msg/s | WAN   183.7 kB
+[166/210] S7 cloud  rep08 latency   8644.8 ms | delivered 100.00% |  99.97 msg/s | WAN   971.8 kB
+[167/210] S7 edge   rep08 latency      0.8 ms | delivered 100.00% | 100.00 msg/s | WAN     0.0 kB
+[168/210] S7 hybrid rep08 latency      0.8 ms | delivered 100.00% | 100.00 msg/s | WAN   183.7 kB
+[169/210] S1 cloud  rep09 latency     26.9 ms | delivered 100.00% |  10.00 msg/s | WAN    97.2 kB
+[170/210] S1 edge   rep09 latency      1.0 ms | delivered 100.00% |  10.00 msg/s | WAN     0.0 kB
+[171/210] S1 hybrid rep09 latency      1.1 ms | delivered 100.00% |  10.00 msg/s | WAN    21.5 kB
+[172/210] S2 cloud  rep09 latency     26.2 ms | delivered 100.00% |  50.00 msg/s | WAN   486.0 kB
+[173/210] S2 edge   rep09 latency      0.6 ms | delivered 100.00% |  50.02 msg/s | WAN     0.0 kB
+[174/210] S2 hybrid rep09 latency      0.6 ms | delivered 100.00% |  49.98 msg/s | WAN    95.3 kB
+[175/210] S3 cloud  rep09 latency     24.9 ms | delivered 100.00% | 100.00 msg/s | WAN   972.0 kB
+[176/210] S3 edge   rep09 latency      0.7 ms | delivered 100.00% | 100.00 msg/s | WAN     0.0 kB
+[177/210] S3 hybrid rep09 latency      0.9 ms | delivered 100.00% | 100.00 msg/s | WAN   194.3 kB
+[178/210] S4 cloud  rep09 latency    204.9 ms | delivered 100.00% | 100.00 msg/s | WAN   972.0 kB
+[179/210] S4 edge   rep09 latency      0.8 ms | delivered 100.00% | 100.00 msg/s | WAN     0.0 kB
+[180/210] S4 hybrid rep09 latency      1.0 ms | delivered 100.00% | 100.00 msg/s | WAN   194.3 kB | PROBLEM: devices sent late; network simulator late
+[181/210] S5 cloud  rep09 latency     26.4 ms | delivered  94.63% |  94.63 msg/s | WAN   972.1 kB | PROBLEM: devices sent late
+[182/210] S5 edge   rep09 latency      0.9 ms | delivered 100.00% |  99.98 msg/s | WAN     0.0 kB | PROBLEM: devices sent late
+[183/210] S5 hybrid rep09 latency      1.0 ms | delivered 100.00% | 100.02 msg/s | WAN   194.3 kB | PROBLEM: devices sent late; network simulator late
+[184/210] S6 cloud  rep09 latency  24177.0 ms | delivered  45.00% |  49.38 msg/s | WAN   480.0 kB | PROBLEM: devices sent late
+[185/210] S6 edge   rep09 latency      0.9 ms | delivered 100.00% | 100.00 msg/s | WAN     0.0 kB | PROBLEM: devices sent late
+[186/210] S6 hybrid rep09 latency      1.0 ms | delivered 100.00% | 100.00 msg/s | WAN   194.1 kB | PROBLEM: devices sent late; network simulator late
+[187/210] S7 cloud  rep09 latency   8663.0 ms | delivered 100.00% | 100.00 msg/s | WAN   971.9 kB | PROBLEM: devices sent late
+[188/210] S7 edge   rep09 latency      0.9 ms | delivered 100.00% | 100.00 msg/s | WAN     0.0 kB | PROBLEM: devices sent late
+[189/210] S7 hybrid rep09 latency      1.0 ms | delivered 100.00% | 100.00 msg/s | WAN   194.3 kB | PROBLEM: devices sent late; network simulator late
+[190/210] S1 cloud  rep10 latency     30.8 ms | delivered 100.00% |  10.00 msg/s | WAN    97.2 kB | PROBLEM: devices sent late; network simulator late
+[191/210] S1 edge   rep10 latency      1.1 ms | delivered 100.00% |  10.00 msg/s | WAN     0.0 kB | PROBLEM: devices sent late
+[192/210] S1 hybrid rep10 latency      1.3 ms | delivered 100.00% |  10.00 msg/s | WAN    21.1 kB | PROBLEM: devices sent late; network simulator late
+[193/210] S2 cloud  rep10 latency     27.3 ms | delivered 100.00% |  50.00 msg/s | WAN   485.9 kB | PROBLEM: devices sent late; network simulator late
+[194/210] S2 edge   rep10 latency      0.9 ms | delivered 100.00% |  50.00 msg/s | WAN     0.0 kB | PROBLEM: devices sent late
+[195/210] S2 hybrid rep10 latency      1.1 ms | delivered 100.00% |  50.00 msg/s | WAN    95.9 kB | PROBLEM: devices sent late; network simulator late
+[196/210] S3 cloud  rep10 latency     25.4 ms | delivered 100.00% | 100.00 msg/s | WAN   971.8 kB
+[197/210] S3 edge   rep10 latency      1.2 ms | delivered 100.00% |  99.98 msg/s | WAN     0.0 kB
+[198/210] S3 hybrid rep10 latency      0.7 ms | delivered 100.00% | 100.02 msg/s | WAN   194.0 kB
+[199/210] S4 cloud  rep10 latency    204.0 ms | delivered 100.00% | 100.00 msg/s | WAN   971.9 kB
+[200/210] S4 edge   rep10 latency      1.0 ms | delivered 100.00% | 100.02 msg/s | WAN     0.0 kB
+[201/210] S4 hybrid rep10 latency      1.0 ms | delivered 100.00% | 100.00 msg/s | WAN   194.0 kB
+[202/210] S5 cloud  rep10 latency     24.9 ms | delivered  94.97% |  94.98 msg/s | WAN   971.9 kB
+[203/210] S5 edge   rep10 latency      0.7 ms | delivered 100.00% | 100.00 msg/s | WAN     0.0 kB
+[204/210] S5 hybrid rep10 latency      1.1 ms | delivered 100.00% |  99.98 msg/s | WAN   194.0 kB
+[205/210] S6 cloud  rep10 latency  24145.8 ms | delivered  45.00% |  49.38 msg/s | WAN   480.1 kB
+[206/210] S6 edge   rep10 latency      1.1 ms | delivered 100.00% | 100.00 msg/s | WAN     0.0 kB
+[207/210] S6 hybrid rep10 latency      1.1 ms | delivered 100.00% |  99.98 msg/s | WAN   194.0 kB
+[208/210] S7 cloud  rep10 latency   8640.9 ms | delivered 100.00% | 100.00 msg/s | WAN   972.0 kB
+[209/210] S7 edge   rep10 latency      1.1 ms | delivered 100.00% | 100.00 msg/s | WAN     0.0 kB
+[210/210] S7 hybrid rep10 latency      1.0 ms | delivered 100.00% | 100.02 msg/s | WAN   194.0 kB
+done, 24 run(s) with a problem. Results: /Users/user/study/s9/iot/project/results

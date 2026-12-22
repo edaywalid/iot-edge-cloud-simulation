@@ -1,0 +1,26 @@
+24 runs to do, about 32 min
+[1/24] S6 cloud  rep01 latency  24169.2 ms | delivered  45.00% |  49.38 msg/s | WAN   480.0 kB
+[2/24] S6 edge   rep01 latency      1.1 ms | delivered 100.00% | 100.00 msg/s | WAN     0.0 kB
+[3/24] S2 hybrid rep02 latency      1.1 ms | delivered 100.00% |  50.00 msg/s | WAN   110.3 kB
+[4/24] S1 hybrid rep04 latency      1.2 ms | delivered 100.00% |  10.00 msg/s | WAN    15.6 kB
+[5/24] S2 hybrid rep04 latency      0.8 ms | delivered 100.00% |  50.00 msg/s | WAN    97.6 kB
+[6/24] S1 cloud  rep05 latency     26.5 ms | delivered 100.00% |  10.00 msg/s | WAN    97.2 kB
+[7/24] S1 edge   rep06 latency      0.9 ms | delivered 100.00% |  10.00 msg/s | WAN     0.0 kB
+[8/24] S1 cloud  rep07 latency     27.3 ms | delivered 100.00% |  10.00 msg/s | WAN    97.2 kB
+[9/24] S4 hybrid rep09 latency      0.7 ms | delivered 100.00% | 100.00 msg/s | WAN   194.3 kB
+[10/24] S5 cloud  rep09 latency     24.0 ms | delivered  94.63% |  94.63 msg/s | WAN   971.9 kB
+[11/24] S5 edge   rep09 latency      1.0 ms | delivered 100.00% | 100.00 msg/s | WAN     0.0 kB
+[12/24] S5 hybrid rep09 latency      1.1 ms | delivered 100.00% | 100.00 msg/s | WAN   194.3 kB
+[13/24] S6 cloud  rep09 latency  24178.5 ms | delivered  45.00% |  49.38 msg/s | WAN   479.9 kB
+[14/24] S6 edge   rep09 latency      1.0 ms | delivered 100.00% |  99.98 msg/s | WAN     0.0 kB
+[15/24] S6 hybrid rep09 latency      1.3 ms | delivered 100.00% | 100.00 msg/s | WAN   194.1 kB
+[16/24] S7 cloud  rep09 latency   8663.2 ms | delivered 100.00% | 100.00 msg/s | WAN   971.9 kB
+[17/24] S7 edge   rep09 latency      1.2 ms | delivered 100.00% | 100.00 msg/s | WAN     0.0 kB
+[18/24] S7 hybrid rep09 latency      0.9 ms | delivered 100.00% | 100.00 msg/s | WAN   194.3 kB
+[19/24] S1 cloud  rep10 latency     28.7 ms | delivered 100.00% |  10.00 msg/s | WAN    97.2 kB
+[20/24] S1 edge   rep10 latency      1.4 ms | delivered 100.00% |  10.00 msg/s | WAN     0.0 kB
+[21/24] S1 hybrid rep10 latency      1.4 ms | delivered 100.00% |  10.00 msg/s | WAN    21.1 kB
+[22/24] S2 cloud  rep10 latency     25.3 ms | delivered 100.00% |  50.00 msg/s | WAN   485.9 kB
+[23/24] S2 edge   rep10 latency      0.9 ms | delivered 100.00% |  50.00 msg/s | WAN     0.0 kB
+[24/24] S2 hybrid rep10 latency      0.6 ms | delivered 100.00% |  50.00 msg/s | WAN    95.8 kB
+done, 0 run(s) with a problem. Results: /Users/user/study/s9/iot/project/results
